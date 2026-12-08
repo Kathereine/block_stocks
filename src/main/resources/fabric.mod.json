@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "block_stocks",
+	"version": "${version}",
+	"name": "Block Stocks",
+	"description": "Yumm Yumm I love eating stones!",
+	"authors": [
+		"Kathereine"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/block_stocks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"kath.blocks.BlockStocks"
+		],
+		"client": [
+			"kath.blocks.client.BlockStocksClient"
+		]
+	},
+	"mixins": [
+		"block_stocks.mixins.json",
+		{
+			"config": "block_stocks.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

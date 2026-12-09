@@ -21,6 +21,7 @@
     "block_stocks:obsidian_brick_stairs",
     "block_stocks:obsidian_brick_wall",
     "block_stocks:polished_obsidian_slab",
-    "block_stocks:polished_obsidian_stairs"
+    "block_stocks:polished_obsidian_stairs",
+    "block_stocks:obsidian_glass_pane"
   ]
 }

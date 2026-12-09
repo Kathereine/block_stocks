@@ -15,7 +15,12 @@
     "block_stocks:obsidian_bricks",
     "block_stocks:chiseled_obsidian",
     "block_stocks:andesite_brick_slab",
-    "block_stocks:andesite_brick_stair",
-    "block_stocks:andesite_brick_Wall"
+    "block_stocks:andesite_brick_stairs",
+    "block_stocks:andesite_brick_wall",
+    "block_stocks:obsidian_brick_slab",
+    "block_stocks:obsidian_brick_stairs",
+    "block_stocks:obsidian_brick_wall",
+    "block_stocks:polished_obsidian_slab",
+    "block_stocks:polished_obsidian_stairs"
   ]
 }

@@ -16,6 +16,9 @@
 		],
 		"client": [
 			"kath.blocks.client.BlockStocksClient"
+		],
+		"fabric-datagen": [
+			"kath.blocks.client.datagen.BlockStocksDataGenerator"
 		]
 	},
 	"mixins": [

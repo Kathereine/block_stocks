@@ -20,4 +20,20 @@ public class StocksBlocksItemIds {
     public static final BlockItemId POLISHED_BEDROCK = create("polished_bedrock");
     public static final BlockItemId CHISELED_BEDROCK = create("chiseled_bedrock");
     public static final BlockItemId BEDROCK_PILLAR = create("bedrock_pillar");
+    public static final BlockItemId POLISHED_OBSIDIAN = create("polished_obsidian");
+    public static final BlockItemId OBSIDIAN_BRICKS = create("obsidian_bricks");
+    public static final BlockItemId CHISELED_OBSIDIAN = create("chiseled_obsidian");
+    public static final BlockItemId OBSIDIAN_PILLAR = create("obsidian_pillar");
+    public static final BlockItemId OBSIDIAN_GLASS = create("obsidian_glass");
+    public static final BlockItemId OBSIDIAN_GLASS_PANE = create("obsidian_glass_pane");
+    public static final BlockItemId ANDESITE_BRICK_SLAB = create("andesite_brick_slab");
+    public static final BlockItemId ANDESITE_BRICK_STAIRS = create("andesite_brick_stairs");
+    public static final BlockItemId ANDESITE_BRICK_WALL = create("andesite_brick_wall");
+    public static final BlockItemId POLISHED_BEDROCK_SLAB = create("polished_bedrock_slab");
+    public static final BlockItemId POLISHED_BEDROCK_STAIRS = create("polished_bedrock_stairs");
+    public static final BlockItemId POLISHED_OBSIDIAN_SLAB = create("polished_obsidian_slab");
+    public static final BlockItemId POLISHED_OBSIDIAN_STAIRS = create("polished_obsidian_stairs");
+    public static final BlockItemId OBSIDIAN_BRICK_SLAB = create("obsidian_brick_slab");
+    public static final BlockItemId OBSIDIAN_BRICK_STAIRS = create("obsidian_brick_stairs");
+    public static final BlockItemId OBSIDIAN_BRICK_WALL = create("obsidian_brick_wall");
 }

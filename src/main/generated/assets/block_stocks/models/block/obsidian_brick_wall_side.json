@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side",
+  "textures": {
+    "wall": "block_stocks:block/obsidian_bricks"
+  }
+}

@@ -8,6 +8,14 @@
     "block_stocks:mossy_andesite_bricks",
     "block_stocks:andesite_pillar",
     "block_stocks:stone_tiles",
-    "block_stocks:stone_pillar"
+    "block_stocks:stone_pillar",
+    "block_stocks:obsidian_pillar",
+    "block_stocks:obsidian_glass",
+    "block_stocks:polished_obsidian",
+    "block_stocks:obsidian_bricks",
+    "block_stocks:chiseled_obsidian",
+    "block_stocks:andesite_brick_slab",
+    "block_stocks:andesite_brick_stair",
+    "block_stocks:andesite_brick_Wall"
   ]
 }

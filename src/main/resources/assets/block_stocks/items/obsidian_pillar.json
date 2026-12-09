@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "block_stocks:block/andesite_bricks"
+    "model": "block_stocks:block/obsidian_pillar"
   }
 }

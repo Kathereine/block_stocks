@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "block_stocks:block/polished_bedrock_slab"
+    },
+    "type=double": {
+      "model": "block_stocks:block/polished_bedrock"
+    },
+    "type=top": {
+      "model": "block_stocks:block/polished_bedrock_slab_top"
+    }
+  }
+}

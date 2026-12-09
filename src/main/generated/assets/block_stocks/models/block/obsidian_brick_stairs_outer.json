@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "block_stocks:block/obsidian_bricks",
+    "side": "block_stocks:block/obsidian_bricks",
+    "top": "block_stocks:block/obsidian_bricks"
+  }
+}

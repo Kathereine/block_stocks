@@ -4,6 +4,8 @@ import kath.blocks.stockedBlocks.*;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.data.BlockFamilies;
+import net.minecraft.data.BlockFamily;
 import net.minecraft.references.BlockItemId;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
@@ -69,6 +71,23 @@ public class StocksBlocks {
     public static final Block MAGMA_BRICK_SLAB = register(StocksBlocksItemIds.MAGMA_BRICK_SLAB, MagmaSlab::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
     public static final Block MAGMA_BRICK_STAIRS = register(StocksBlocksItemIds.MAGMA_BRICK_STAIRS, settings -> new MagmaStairs(MAGMA_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
     public static final Block MAGMA_BRICK_WALL = register(StocksBlocksItemIds.MAGMA_BRICK_WALL, MagmaWall::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
+
+    // Block Families
+    public static final BlockFamily POLISHED_ANDESITE_STOCKS =
+            new BlockFamily.Builder(Blocks.POLISHED_ANDESITE)
+                    .bricks(ANDESITE_BRICKS)
+                    .pillar(ANDESITE_PILLAR)
+                    .generateStonecutterRecipe()
+                    .getFamily();
+    public static final BlockFamily ANDESITE_BRICK_FAMILY =
+            new BlockFamily.Builder(StocksBlocks.ANDESITE_BRICKS)
+                    .stairs(StocksBlocks.ANDESITE_BRICK_STAIRS)
+                    .slab(StocksBlocks.ANDESITE_BRICK_SLAB)
+                    .wall(StocksBlocks.ANDESITE_BRICK_WALL)
+                    .tiles(StocksBlocks.ANDESITE_TILES)
+                    .cracked(StocksBlocks.CRACKED_ANDESITE_BRICKS)
+                    .generateStonecutterRecipe()
+                    .getFamily();
 
     public static void initialize() {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register((creativeTab) -> {

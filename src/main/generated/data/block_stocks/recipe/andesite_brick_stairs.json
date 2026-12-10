@@ -2,12 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "s": "block_stocks:andesite_brick_slab"
+    "#": "block_stocks:andesite_bricks"
   },
   "pattern": [
-    "s  ",
-    "ss ",
-    "sss"
+    "#  ",
+    "## ",
+    "###"
   ],
   "result": {
     "count": 4,

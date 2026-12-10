@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_andesite_brick_slab": {
+    "has_andesite_bricks": {
       "conditions": {
         "items": [
           {
-            "items": "block_stocks:andesite_brick_slab"
+            "items": "block_stocks:andesite_bricks"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_andesite_brick_slab"
+      "has_andesite_bricks"
     ]
   ],
   "rewards": {

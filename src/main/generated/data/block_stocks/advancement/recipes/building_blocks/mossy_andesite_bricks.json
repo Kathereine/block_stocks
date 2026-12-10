@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_andesite_brick_slab": {
+    "has_andesite_bricks": {
       "conditions": {
         "items": [
           {
-            "items": "block_stocks:andesite_brick_slab"
+            "items": "block_stocks:andesite_bricks"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "block_stocks:andesite_brick_wall"
+        "recipes": "block_stocks:mossy_andesite_bricks"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_andesite_brick_slab"
+      "has_andesite_bricks"
     ]
   ],
   "rewards": {
     "recipes": [
-      "block_stocks:andesite_brick_wall"
+      "block_stocks:mossy_andesite_bricks"
     ]
   }
 }

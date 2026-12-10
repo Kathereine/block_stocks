@@ -2,13 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "s": "minecraft:polished_andesite"
+    "#": "minecraft:polished_andesite"
   },
   "pattern": [
-    "ss",
-    "ss"
+    "##",
+    "##"
   ],
   "result": {
+    "count": 4,
     "id": "block_stocks:andesite_bricks"
   }
 }

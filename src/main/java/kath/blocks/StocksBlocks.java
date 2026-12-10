@@ -4,7 +4,6 @@ import kath.blocks.stockedBlocks.*;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.data.BlockFamilies;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.references.BlockItemId;
 import net.minecraft.resources.ResourceKey;
@@ -66,6 +65,7 @@ public class StocksBlocks {
     public static final Block CRYING_OBSIDIAN_BRICK_STAIRS = register(StocksBlocksItemIds.CRYING_OBSIDIAN_BRICK_STAIRS, settings -> new CryingStairs(CRYING_OBSIDIAN_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.CRYING_OBSIDIAN_BRICKS));
     public static final Block CRYING_OBSIDIAN_BRICK_WALL = register(StocksBlocksItemIds.CRYING_OBSIDIAN_BRICK_WALL, CryingWall::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.CRYING_OBSIDIAN_BRICKS));
     public static final Block MAGMA_BRICKS = register(StocksBlocksItemIds.MAGMA_BRICKS, MagmaBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.MAGMA_BLOCK));
+    public static final Block CRACKED_MAGMA_BRICKS = register(StocksBlocksItemIds.CRACKED_MAGMA_BRICKS, MagmaBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.MAGMA_BLOCK));
     public static final Block CHISELED_MAGMA = register(StocksBlocksItemIds.CHISELED_MAGMA, MagmaBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.MAGMA_BLOCK));
     public static final Block MAGMA_PILLAR = register(StocksBlocksItemIds.MAGMA_PILLAR, MagmaPillar::new, BlockBehaviour.Properties.ofFullCopy(Blocks.MAGMA_BLOCK));
     public static final Block MAGMA_BRICK_SLAB = register(StocksBlocksItemIds.MAGMA_BRICK_SLAB, MagmaSlab::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
@@ -80,12 +80,22 @@ public class StocksBlocks {
                     .generateStonecutterRecipe()
                     .getFamily();
     public static final BlockFamily ANDESITE_BRICK_FAMILY =
-            new BlockFamily.Builder(StocksBlocks.ANDESITE_BRICKS)
-                    .stairs(StocksBlocks.ANDESITE_BRICK_STAIRS)
-                    .slab(StocksBlocks.ANDESITE_BRICK_SLAB)
-                    .wall(StocksBlocks.ANDESITE_BRICK_WALL)
-                    .tiles(StocksBlocks.ANDESITE_TILES)
-                    .cracked(StocksBlocks.CRACKED_ANDESITE_BRICKS)
+            new BlockFamily.Builder(ANDESITE_BRICKS)
+                    .stairs(ANDESITE_BRICK_STAIRS)
+                    .slab(ANDESITE_BRICK_SLAB)
+                    .wall(ANDESITE_BRICK_WALL)
+                    .tiles(ANDESITE_TILES)
+                    .cracked(CRACKED_ANDESITE_BRICKS)
+                    .generateStonecutterRecipe()
+                    .getFamily();
+    public static final BlockFamily MAGMA_BRICK_FAMILY =
+            new BlockFamily.Builder(MAGMA_BRICKS)
+                    .stairs(MAGMA_BRICK_STAIRS)
+                    .slab(MAGMA_BRICK_SLAB)
+                    .wall(MAGMA_BRICK_WALL)
+                    .cracked(CRACKED_MAGMA_BRICKS)
+                    .chiseled(CHISELED_MAGMA)
+                    .pillar(MAGMA_PILLAR)
                     .generateStonecutterRecipe()
                     .getFamily();
 
@@ -130,6 +140,7 @@ public class StocksBlocks {
             creativeTab.insertAfter(StocksBlocks.MAGMA_BRICK_SLAB.asItem(),StocksBlocks.MAGMA_BRICK_WALL.asItem());
             creativeTab.insertAfter(StocksBlocks.MAGMA_BRICK_WALL.asItem(),StocksBlocks.CHISELED_MAGMA.asItem());
             creativeTab.insertAfter(StocksBlocks.CHISELED_MAGMA.asItem(),StocksBlocks.MAGMA_PILLAR.asItem());
+            creativeTab.insertBefore(StocksBlocks.CHISELED_MAGMA.asItem(),StocksBlocks.CRACKED_MAGMA_BRICKS.asItem());
         });
     }
 }

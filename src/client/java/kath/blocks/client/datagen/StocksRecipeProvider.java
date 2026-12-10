@@ -14,8 +14,8 @@ import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Recipe;
-import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -45,12 +45,10 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                         .define('s', Items.POLISHED_ANDESITE_SLAB)
                         .unlockedBy(getHasName(Items.POLISHED_ANDESITE_SLAB), has(Items.POLISHED_ANDESITE_SLAB))
                         .save(output);
-                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,
-                        StocksBlocks.ANDESITE_BRICK_FAMILY.get(BlockFamily.Variant.BRICKS).asItem(),
-                        Items.ANDESITE);
-                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,
-                        StocksBlocks.ANDESITE_BRICK_FAMILY.get(BlockFamily.Variant.BRICKS).asItem(),
-                        Items.POLISHED_ANDESITE);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.ANDESITE_BRICK_FAMILY, Blocks.ANDESITE);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.ANDESITE_BRICK_FAMILY, Blocks.POLISHED_ANDESITE);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.POLISHED_ANDESITE_STOCKS,Blocks.ANDESITE);
+                generateRecipes(StocksBlocks.MAGMA_BRICK_FAMILY, FeatureFlags.DEFAULT_FLAGS);
             }
 
             private void generateStonecutterFamilyRecipesNewBase(BlockFamily family, Block block) {

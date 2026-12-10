@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "block_stocks:cracked_magma_bricks"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

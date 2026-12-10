@@ -5,7 +5,7 @@
 		"0": "block_stocks:block/magma_pillar",
 		"1": "block_stocks:block/magma_pillar_top",
 		"2": "block_stocks:block/magma_flow",
-		"particle": "block_stocks:block/magma_pillar"
+		"particle": "block_stocks:block/magma_pillar_top"
 	},
 	"elements": [
 		{

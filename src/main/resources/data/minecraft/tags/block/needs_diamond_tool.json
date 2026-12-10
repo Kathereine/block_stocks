@@ -10,6 +10,10 @@
         "block_stocks:obsidian_brick_slab",
         "block_stocks:obsidian_brick_stairs",
         "block_stocks:obsidian_brick_wall",
+        "block_stocks:crying_obsidian_bricks",
+        "block_stocks:crying_obsidian_brick_slab",
+        "block_stocks:crying_obsidian_brick_stairs",
+        "block_stocks:crying_obsidian_brick_wall",
         "block_stocks:chiseled_obsidian"
     ]
 }

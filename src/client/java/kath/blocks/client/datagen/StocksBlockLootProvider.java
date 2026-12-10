@@ -18,15 +18,25 @@ public class StocksBlockLootProvider extends FabricBlockLootSubProvider {
         dropSelf(StocksBlocks.CHISELED_OBSIDIAN);
         dropSelf(StocksBlocks.OBSIDIAN_BRICKS);
         dropSelf(StocksBlocks.OBSIDIAN_PILLAR);
-        createSlabItemTable(StocksBlocks.ANDESITE_BRICK_SLAB);
+        add(StocksBlocks.ANDESITE_BRICK_SLAB,createSlabItemTable(StocksBlocks.ANDESITE_BRICK_SLAB));
         dropSelf(StocksBlocks.ANDESITE_BRICK_STAIRS);
         dropSelf(StocksBlocks.ANDESITE_BRICK_WALL);
         dropWhenSilkTouch(StocksBlocks.OBSIDIAN_GLASS);
         dropWhenSilkTouch(StocksBlocks.OBSIDIAN_GLASS_PANE);
         dropSelf(StocksBlocks.POLISHED_OBSIDIAN_STAIRS);
-        createSlabItemTable(StocksBlocks.POLISHED_OBSIDIAN_SLAB);
-        createSlabItemTable(StocksBlocks.OBSIDIAN_BRICK_SLAB);
+        add(StocksBlocks.POLISHED_OBSIDIAN_SLAB,createSlabItemTable(StocksBlocks.POLISHED_OBSIDIAN_SLAB));
+        add(StocksBlocks.OBSIDIAN_BRICK_SLAB,createSlabItemTable(StocksBlocks.OBSIDIAN_BRICK_SLAB));
         dropSelf(StocksBlocks.OBSIDIAN_BRICK_STAIRS);
         dropSelf(StocksBlocks.OBSIDIAN_BRICK_WALL);
+        add(StocksBlocks.CRYING_OBSIDIAN_BRICK_SLAB,createSlabItemTable(StocksBlocks.CRYING_OBSIDIAN_BRICK_SLAB));
+        dropSelf(StocksBlocks.CRYING_OBSIDIAN_BRICK_STAIRS);
+        dropSelf(StocksBlocks.CRYING_OBSIDIAN_BRICK_WALL);
+        dropSelf(StocksBlocks.CRYING_OBSIDIAN_BRICKS);
+        add(StocksBlocks.MAGMA_BRICK_SLAB,createSlabItemTable(StocksBlocks.MAGMA_BRICK_SLAB));
+        dropSelf(StocksBlocks.MAGMA_BRICK_STAIRS);
+        dropSelf(StocksBlocks.MAGMA_BRICK_WALL);
+        dropSelf(StocksBlocks.MAGMA_BRICKS);
+        dropSelf(StocksBlocks.CHISELED_MAGMA);
+        dropSelf(StocksBlocks.MAGMA_PILLAR);
     }
 }

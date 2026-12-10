@@ -2,6 +2,8 @@
     "replace": false,
     "values": [
         "block_stocks:andesite_brick_wall",
-        "block_stocks:obsidian_brick_wall"
+        "block_stocks:obsidian_brick_wall",
+        "block_stocks:crying_obsidian_brick_wall",
+        "block_stocks:magma_brick_wall"
     ]
 }

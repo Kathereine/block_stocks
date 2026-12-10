@@ -36,4 +36,14 @@ public class StocksBlocksItemIds {
     public static final BlockItemId OBSIDIAN_BRICK_SLAB = create("obsidian_brick_slab");
     public static final BlockItemId OBSIDIAN_BRICK_STAIRS = create("obsidian_brick_stairs");
     public static final BlockItemId OBSIDIAN_BRICK_WALL = create("obsidian_brick_wall");
+    public static final BlockItemId CRYING_OBSIDIAN_BRICK_SLAB = create("crying_obsidian_brick_slab");
+    public static final BlockItemId CRYING_OBSIDIAN_BRICK_STAIRS = create("crying_obsidian_brick_stairs");
+    public static final BlockItemId CRYING_OBSIDIAN_BRICK_WALL = create("crying_obsidian_brick_wall");
+    public static final BlockItemId MAGMA_BRICKS = create("magma_bricks");
+    public static final BlockItemId CHISELED_MAGMA = create("chiseled_magma");
+    public static final BlockItemId MAGMA_PILLAR = create("magma_pillar");
+    public static final BlockItemId MAGMA_BRICK_SLAB = create("magma_brick_slab");
+    public static final BlockItemId MAGMA_BRICK_STAIRS = create("magma_brick_stairs");
+    public static final BlockItemId MAGMA_BRICK_WALL = create("magma_brick_wall");
+    public static final BlockItemId CRYING_OBSIDIAN_BRICKS = create("crying_obsidian_bricks");
 }

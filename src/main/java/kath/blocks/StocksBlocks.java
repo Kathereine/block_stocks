@@ -1,5 +1,6 @@
 package kath.blocks;
 
+import kath.blocks.stockedBlocks.*;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -44,7 +45,8 @@ public class StocksBlocks {
     public static final Block BEDROCK_PILLAR = register(StocksBlocksItemIds.BEDROCK_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.BEDROCK));
     public static final Block POLISHED_OBSIDIAN = register(StocksBlocksItemIds.POLISHED_OBSIDIAN, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.OBSIDIAN).destroyTime((Blocks.OBSIDIAN.defaultDestroyTime()/4)*3));
     public static final Block OBSIDIAN_BRICKS = register(StocksBlocksItemIds.OBSIDIAN_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.OBSIDIAN).destroyTime((Blocks.OBSIDIAN.defaultDestroyTime()/4)*3));
-    public static final Block CHISELED_OBSIDIAN = register(StocksBlocksItemIds.CHISELED_OBSIDIAN, CryingObsidianBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.CRYING_OBSIDIAN));
+    public static final Block CHISELED_OBSIDIAN = register(StocksBlocksItemIds.CHISELED_OBSIDIAN, CryingObsidianBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.CRYING_OBSIDIAN).destroyTime((Blocks.OBSIDIAN.defaultDestroyTime()/4)*3));
+    public static final Block CRYING_OBSIDIAN_BRICKS = register(StocksBlocksItemIds.CRYING_OBSIDIAN_BRICKS, CryingObsidianBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.CRYING_OBSIDIAN).destroyTime((Blocks.OBSIDIAN.defaultDestroyTime()/4)*3));
     public static final Block OBSIDIAN_GLASS = register(StocksBlocksItemIds.OBSIDIAN_GLASS, TransparentBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.OBSIDIAN).destroyTime(Blocks.OBSIDIAN.defaultDestroyTime()/2).sound(SoundType.GLASS).instrument(NoteBlockInstrument.HAT).noOcclusion().isValidSpawn(Blocks::never).isRedstoneConductor(Blocks::never).isSuffocating(Blocks::never));
     public static final Block OBSIDIAN_GLASS_PANE = register(StocksBlocksItemIds.OBSIDIAN_GLASS_PANE, IronBarsBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.OBSIDIAN).destroyTime(Blocks.OBSIDIAN.defaultDestroyTime()/2).sound(SoundType.GLASS).instrument(NoteBlockInstrument.HAT).noOcclusion().isValidSpawn(Blocks::never).isRedstoneConductor(Blocks::never).isSuffocating(Blocks::never));
     public static final Block OBSIDIAN_PILLAR = register(StocksBlocksItemIds.OBSIDIAN_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.OBSIDIAN).destroyTime((Blocks.OBSIDIAN.defaultDestroyTime()/4)*3));
@@ -56,8 +58,17 @@ public class StocksBlocks {
     public static final Block POLISHED_OBSIDIAN_SLAB = register(StocksBlocksItemIds.POLISHED_OBSIDIAN_SLAB, SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.POLISHED_OBSIDIAN));
     public static final Block POLISHED_OBSIDIAN_STAIRS = register(StocksBlocksItemIds.POLISHED_OBSIDIAN_STAIRS, settings -> new StairBlock(ANDESITE_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.POLISHED_OBSIDIAN));
     public static final Block OBSIDIAN_BRICK_SLAB = register(StocksBlocksItemIds.OBSIDIAN_BRICK_SLAB, SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.OBSIDIAN_BRICKS));
-    public static final Block OBSIDIAN_BRICK_STAIRS = register(StocksBlocksItemIds.OBSIDIAN_BRICK_STAIRS, settings -> new StairBlock(OBSIDIAN_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.ANDESITE_BRICKS));
+    public static final Block OBSIDIAN_BRICK_STAIRS = register(StocksBlocksItemIds.OBSIDIAN_BRICK_STAIRS, settings -> new StairBlock(OBSIDIAN_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.OBSIDIAN_BRICKS));
     public static final Block OBSIDIAN_BRICK_WALL = register(StocksBlocksItemIds.OBSIDIAN_BRICK_WALL, WallBlock::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.OBSIDIAN_BRICKS));
+    public static final Block CRYING_OBSIDIAN_BRICK_SLAB = register(StocksBlocksItemIds.CRYING_OBSIDIAN_BRICK_SLAB, CryingSlab::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.CRYING_OBSIDIAN_BRICKS));
+    public static final Block CRYING_OBSIDIAN_BRICK_STAIRS = register(StocksBlocksItemIds.CRYING_OBSIDIAN_BRICK_STAIRS, settings -> new CryingStairs(CRYING_OBSIDIAN_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.CRYING_OBSIDIAN_BRICKS));
+    public static final Block CRYING_OBSIDIAN_BRICK_WALL = register(StocksBlocksItemIds.CRYING_OBSIDIAN_BRICK_WALL, CryingWall::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.CRYING_OBSIDIAN_BRICKS));
+    public static final Block MAGMA_BRICKS = register(StocksBlocksItemIds.MAGMA_BRICKS, MagmaBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.MAGMA_BLOCK));
+    public static final Block CHISELED_MAGMA = register(StocksBlocksItemIds.CHISELED_MAGMA, MagmaBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.MAGMA_BLOCK));
+    public static final Block MAGMA_PILLAR = register(StocksBlocksItemIds.MAGMA_PILLAR, MagmaPillar::new, BlockBehaviour.Properties.ofFullCopy(Blocks.MAGMA_BLOCK));
+    public static final Block MAGMA_BRICK_SLAB = register(StocksBlocksItemIds.MAGMA_BRICK_SLAB, MagmaSlab::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
+    public static final Block MAGMA_BRICK_STAIRS = register(StocksBlocksItemIds.MAGMA_BRICK_STAIRS, settings -> new MagmaStairs(MAGMA_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
+    public static final Block MAGMA_BRICK_WALL = register(StocksBlocksItemIds.MAGMA_BRICK_WALL, MagmaWall::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
 
     public static void initialize() {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register((creativeTab) -> {
@@ -90,6 +101,16 @@ public class StocksBlocks {
             creativeTab.insertAfter(StocksBlocks.OBSIDIAN_BRICKS.asItem(),StocksBlocks.OBSIDIAN_BRICK_STAIRS.asItem());
             creativeTab.insertAfter(StocksBlocks.OBSIDIAN_BRICK_STAIRS.asItem(),StocksBlocks.OBSIDIAN_BRICK_SLAB.asItem());
             creativeTab.insertAfter(StocksBlocks.OBSIDIAN_BRICK_SLAB.asItem(),StocksBlocks.OBSIDIAN_BRICK_WALL.asItem());
+            creativeTab.insertAfter(Items.CRYING_OBSIDIAN,StocksBlocks.CRYING_OBSIDIAN_BRICKS.asItem());
+            creativeTab.insertAfter(StocksBlocks.CRYING_OBSIDIAN_BRICKS.asItem(),StocksBlocks.CRYING_OBSIDIAN_BRICK_STAIRS.asItem());
+            creativeTab.insertAfter(StocksBlocks.CRYING_OBSIDIAN_BRICK_STAIRS.asItem(),StocksBlocks.CRYING_OBSIDIAN_BRICK_SLAB.asItem());
+            creativeTab.insertAfter(StocksBlocks.CRYING_OBSIDIAN_BRICK_SLAB.asItem(),StocksBlocks.CRYING_OBSIDIAN_BRICK_WALL.asItem());
+            creativeTab.insertAfter(Items.MAGMA_BLOCK,StocksBlocks.MAGMA_BRICKS.asItem());
+            creativeTab.insertAfter(StocksBlocks.MAGMA_BRICKS.asItem(),StocksBlocks.MAGMA_BRICK_STAIRS.asItem());
+            creativeTab.insertAfter(StocksBlocks.MAGMA_BRICK_STAIRS.asItem(),StocksBlocks.MAGMA_BRICK_SLAB.asItem());
+            creativeTab.insertAfter(StocksBlocks.MAGMA_BRICK_SLAB.asItem(),StocksBlocks.MAGMA_BRICK_WALL.asItem());
+            creativeTab.insertAfter(StocksBlocks.MAGMA_BRICK_WALL.asItem(),StocksBlocks.CHISELED_MAGMA.asItem());
+            creativeTab.insertAfter(StocksBlocks.CHISELED_MAGMA.asItem(),StocksBlocks.MAGMA_PILLAR.asItem());
         });
     }
 }

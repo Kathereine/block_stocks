@@ -25,5 +25,15 @@
   "block.block_stocks.polished_obsidian_stairs": "Polished Obsidian Stairs",
   "block.block_stocks.obsidian_brick_slab": "Obsidian Brick Slab",
   "block.block_stocks.obsidian_brick_stairs": "Obsidian Brick Stairs",
-  "block.block_stocks.obsidian_brick_wall": "Obsidian Brick Wall"
+  "block.block_stocks.obsidian_brick_wall": "Obsidian Brick Wall",
+  "block.block_stocks.crying_obsidian_bricks": "Crying Obsidian Bricks",
+  "block.block_stocks.crying_obsidian_brick_slab": "Crying Obsidian Brick Slab",
+  "block.block_stocks.crying_obsidian_brick_stairs": "Crying Obsidian Brick Stairs",
+  "block.block_stocks.crying_obsidian_brick_wall": "Crying Obsidian Brick Wall",
+  "block.block_stocks.magma_bricks": "Magma Bricks",
+  "block.block_stocks.magma_brick_slab": "Magma Brick Slab",
+  "block.block_stocks.magma_brick_stairs": "Magma Brick Stairs",
+  "block.block_stocks.magma_brick_wall": "Magma Brick Wall",
+  "block.block_stocks.magma_pillar": "Magma Pillar",
+  "block.block_stocks.chiseled_magma": "Chiseled Magma"
 }

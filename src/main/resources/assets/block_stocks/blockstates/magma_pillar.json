@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "block_stocks:block/magma_pillar",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "block_stocks:block/magma_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "block_stocks:block/magma_pillar_horizontal",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "block_stocks:block/magma_pillar_horizontal",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "block_stocks:block/magma_pillar"
+    },
+    "facing=west": {
+      "model": "block_stocks:block/magma_pillar_horizontal",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

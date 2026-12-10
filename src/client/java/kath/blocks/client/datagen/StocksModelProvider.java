@@ -15,6 +15,7 @@ public class StocksModelProvider extends FabricModelProvider {
     public void generateBlockStateModels(BlockModelGenerators blockStateModelGenerator) {
         blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_BEDROCK);
         blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_OBSIDIAN);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_MAGMA);
         blockStateModelGenerator.createGlassBlocks(StocksBlocks.OBSIDIAN_GLASS, StocksBlocks.OBSIDIAN_GLASS_PANE);
         blockStateModelGenerator.family(StocksBlocks.ANDESITE_BRICKS)
                 .stairs(StocksBlocks.ANDESITE_BRICK_STAIRS)
@@ -30,6 +31,14 @@ public class StocksModelProvider extends FabricModelProvider {
                 .stairs(StocksBlocks.OBSIDIAN_BRICK_STAIRS)
                 .slab(StocksBlocks.OBSIDIAN_BRICK_SLAB)
                 .wall(StocksBlocks.OBSIDIAN_BRICK_WALL);
+        blockStateModelGenerator.family(StocksBlocks.MAGMA_BRICKS)
+                .stairs(StocksBlocks.MAGMA_BRICK_STAIRS)
+                .slab(StocksBlocks.MAGMA_BRICK_SLAB)
+                .wall(StocksBlocks.MAGMA_BRICK_WALL);
+        blockStateModelGenerator.family(StocksBlocks.CRYING_OBSIDIAN_BRICKS)
+                .stairs(StocksBlocks.CRYING_OBSIDIAN_BRICK_STAIRS)
+                .slab(StocksBlocks.CRYING_OBSIDIAN_BRICK_SLAB)
+                .wall(StocksBlocks.CRYING_OBSIDIAN_BRICK_WALL);
     }
 
     @Override
@@ -37,6 +46,6 @@ public class StocksModelProvider extends FabricModelProvider {
 
     @Override
     public String getName() {
-        return "BlocksModelProvider";
+        return "StocksModelProvider";
     }
 }

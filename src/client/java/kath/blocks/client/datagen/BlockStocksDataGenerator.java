@@ -10,7 +10,6 @@ public class BlockStocksDataGenerator implements DataGeneratorEntrypoint {
 
         pack.addProvider(StocksModelProvider::new);
         pack.addProvider(StocksBlockLootProvider::new);
-
-
+        pack.addProvider(StocksRecipeProvider::new);
     }
 }

@@ -19,13 +19,16 @@ public class BlockStocks implements ModInitializer {
 	public void onInitialize() {
 		StocksBlocks.initialize();
 
-		int rand = Math.toIntExact(Math.round(Math.random() * 2));
+		int rand = Math.toIntExact(Math.round(Math.random() * 3));
 		if (rand == 0)  {
 			LOGGER.info("Blonks Stonks! (Block Stocks)");
 		} else if (rand == 1) {
 			LOGGER.info("Construction guy here. Where do want these stones? (Block Stocks)");
 		} else if (rand == 2) {
 			LOGGER.info("You know, I really don't know why I made bedrock variants. (Block Stocks)");
+		} else if (rand == 3) {
+			LOGGER.info("You do not even KNOW how hard that magma pillar was to make for NO REASON!");
+			LOGGER.info("...I admit that I typed that while making it and it was because I'm just stupid (Block Stocks)");
 		}
 	}
 

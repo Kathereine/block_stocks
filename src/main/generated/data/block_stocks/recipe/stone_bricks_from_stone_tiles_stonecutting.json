@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "block_stocks:stone_tiles",
+  "result": {
+    "id": "minecraft:stone_bricks"
+  }
+}

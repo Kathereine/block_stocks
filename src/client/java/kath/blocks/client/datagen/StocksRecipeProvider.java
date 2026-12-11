@@ -5,13 +5,13 @@ import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
-import net.minecraft.core.registries.Registries;
+// import net.minecraft.core.registries.Registries;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.world.flag.FeatureFlags;
-import net.minecraft.world.item.Item;
+// import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.block.Block;
@@ -29,7 +29,7 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
         return new RecipeProvider(recipeContext, advancementContext) {
             @Override
             public void buildRecipes() {
-                HolderLookup.RegistryLookup<Item> itemLookup = registries.lookupOrThrow(Registries.ITEM);
+                // HolderLookup.RegistryLookup<Item> itemLookup = registries.lookupOrThrow(Registries.ITEM);
 
                 generateRecipes(StocksBlocks.POLISHED_ANDESITE_STOCKS,FeatureFlags.DEFAULT_FLAGS);
                 generateRecipes(StocksBlocks.ANDESITE_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
@@ -72,13 +72,25 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.PRISMARINE), has(Items.PRISMARINE))
                         .save(output);
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.PRISMARINE_PILLAR.asItem(),Items.PRISMARINE);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.STONE_PILLAR.asItem())
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.STONE)
+                        .unlockedBy(getHasName(Items.STONE), has(Items.STONE))
+                        .save(output);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.STONE_TILES.asItem())
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.STONE_BRICKS)
+                        .unlockedBy(getHasName(Items.STONE_BRICKS), has(Items.STONE_BRICKS))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,Items.STONE,StocksBlocks.STONE_PILLAR.asItem());
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,Items.STONE_BRICKS,StocksBlocks.STONE_TILES.asItem());
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,Items.STONE,StocksBlocks.STONE_TILES.asItem());
             }
 
             private void generateStonecutterFamilyRecipesNewBase(BlockFamily family, Block block) {
-                family.getVariants().forEach((variant, vblock) -> {
-                    this.generateStonecutterRecipe(family, variant, block);
-                });
-
+                family.getVariants().forEach((variant, _) -> this.generateStonecutterRecipe(family, variant, block));
             }
         };
     }

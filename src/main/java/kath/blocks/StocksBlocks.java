@@ -71,6 +71,10 @@ public class StocksBlocks {
     public static final Block MAGMA_BRICK_SLAB = register(StocksBlocksItemIds.MAGMA_BRICK_SLAB, MagmaSlab::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
     public static final Block MAGMA_BRICK_STAIRS = register(StocksBlocksItemIds.MAGMA_BRICK_STAIRS, settings -> new MagmaStairs(MAGMA_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
     public static final Block MAGMA_BRICK_WALL = register(StocksBlocksItemIds.MAGMA_BRICK_WALL, MagmaWall::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.MAGMA_BRICKS));
+    public static final Block PRISMARINE_PILLAR  = register(StocksBlocksItemIds.PRISMARINE_PILLAR, FacingPillar::new, BlockBehaviour.Properties.ofFullCopy(Blocks.PRISMARINE_BRICKS));
+    public static final Block DARK_PRISMARINE_PILLAR  = register(StocksBlocksItemIds.DARK_PRISMARINE_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DARK_PRISMARINE));
+    public static final Block MUD_BRICK_PILLAR = register(StocksBlocksItemIds.MUD_BRICK_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.MUD_BRICKS));
+
 
     // Block Families
     public static final BlockFamily POLISHED_ANDESITE_STOCKS =
@@ -112,6 +116,9 @@ public class StocksBlocks {
             creativeTab.insertAfter(StocksBlocks.CRACKED_ANDESITE_BRICKS.asItem(),StocksBlocks.MOSSY_ANDESITE_BRICKS.asItem());
             creativeTab.insertAfter(Items.CHISELED_STONE_BRICKS,StocksBlocks.STONE_TILES.asItem());
             creativeTab.insertAfter(StocksBlocks.STONE_TILES.asItem(),StocksBlocks.STONE_PILLAR.asItem());
+            creativeTab.insertAfter(Items.PRISMARINE_BRICK_SLAB,StocksBlocks.PRISMARINE_PILLAR.asItem());
+            creativeTab.insertAfter(Items.DARK_PRISMARINE_SLAB,StocksBlocks.DARK_PRISMARINE_PILLAR.asItem());
+            creativeTab.insertAfter(Items.MUD_BRICK_WALL,StocksBlocks.MUD_BRICK_PILLAR.asItem());
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS).register((creativeTab) -> {
             creativeTab.insertAfter(Items.BEDROCK,StocksBlocks.POLISHED_BEDROCK.asItem());

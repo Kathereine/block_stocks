@@ -49,6 +49,29 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                 generateStonecutterFamilyRecipesNewBase(StocksBlocks.ANDESITE_BRICK_FAMILY, Blocks.POLISHED_ANDESITE);
                 generateStonecutterFamilyRecipesNewBase(StocksBlocks.POLISHED_ANDESITE_STOCKS,Blocks.ANDESITE);
                 generateRecipes(StocksBlocks.MAGMA_BRICK_FAMILY, FeatureFlags.DEFAULT_FLAGS);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.MAGMA_BRICK_FAMILY,Blocks.MAGMA_BLOCK);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.MUD_BRICK_PILLAR.asItem(), 2)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.MUD_BRICKS)
+                        .unlockedBy(getHasName(Items.MUD_BRICKS), has(Items.MUD_BRICKS))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.MUD_BRICK_PILLAR.asItem(),Items.MUD_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.MUD_BRICK_PILLAR.asItem(),Items.MUD);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.DARK_PRISMARINE_PILLAR.asItem(), 2)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.DARK_PRISMARINE)
+                        .unlockedBy(getHasName(Items.DARK_PRISMARINE), has(Items.DARK_PRISMARINE))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.DARK_PRISMARINE_PILLAR.asItem(),Items.DARK_PRISMARINE);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.PRISMARINE_PILLAR.asItem(), 2)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.PRISMARINE)
+                        .unlockedBy(getHasName(Items.PRISMARINE), has(Items.PRISMARINE))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.PRISMARINE_PILLAR.asItem(),Items.PRISMARINE);
             }
 
             private void generateStonecutterFamilyRecipesNewBase(BlockFamily family, Block block) {

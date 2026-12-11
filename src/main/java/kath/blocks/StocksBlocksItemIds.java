@@ -47,4 +47,7 @@ public class StocksBlocksItemIds {
     public static final BlockItemId MAGMA_BRICK_STAIRS = create("magma_brick_stairs");
     public static final BlockItemId MAGMA_BRICK_WALL = create("magma_brick_wall");
     public static final BlockItemId CRYING_OBSIDIAN_BRICKS = create("crying_obsidian_bricks");
+    public static final BlockItemId PRISMARINE_PILLAR = create("prismarine_pillar");
+    public static final BlockItemId DARK_PRISMARINE_PILLAR = create("dark_prismarine_pillar");
+    public static final BlockItemId MUD_BRICK_PILLAR = create("mud_brick_pillar");
 }

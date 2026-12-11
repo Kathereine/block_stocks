@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:magma_block",
+  "result": {
+    "id": "block_stocks:magma_pillar"
+  }
+}

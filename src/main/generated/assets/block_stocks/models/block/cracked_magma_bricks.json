@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "block_stocks:block/magma_bricks"
+    "all": "block_stocks:block/cracked_magma_bricks"
   }
 }

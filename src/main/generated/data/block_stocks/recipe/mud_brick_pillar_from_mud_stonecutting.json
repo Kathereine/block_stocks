@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:mud",
+  "result": {
+    "id": "block_stocks:mud_brick_pillar"
+  }
+}

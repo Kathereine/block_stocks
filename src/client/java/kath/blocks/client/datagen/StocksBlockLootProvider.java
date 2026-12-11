@@ -39,5 +39,8 @@ public class StocksBlockLootProvider extends FabricBlockLootSubProvider {
         dropSelf(StocksBlocks.CRACKED_MAGMA_BRICKS);
         dropSelf(StocksBlocks.CHISELED_MAGMA);
         dropSelf(StocksBlocks.MAGMA_PILLAR);
+        dropSelf(StocksBlocks.MUD_BRICK_PILLAR);
+        dropSelf(StocksBlocks.DARK_PRISMARINE_PILLAR);
+        dropSelf(StocksBlocks.PRISMARINE_PILLAR);
     }
 }

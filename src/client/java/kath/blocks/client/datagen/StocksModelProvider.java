@@ -5,7 +5,7 @@ import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
-import net.minecraft.client.data.models.model.ModelTemplates;
+import net.minecraft.client.data.models.model.TexturedModel;
 
 public class StocksModelProvider extends FabricModelProvider {
     public StocksModelProvider(FabricPackOutput output) {
@@ -35,12 +35,14 @@ public class StocksModelProvider extends FabricModelProvider {
         blockStateModelGenerator.family(StocksBlocks.MAGMA_BRICKS)
                 .stairs(StocksBlocks.MAGMA_BRICK_STAIRS)
                 .slab(StocksBlocks.MAGMA_BRICK_SLAB)
-                .wall(StocksBlocks.MAGMA_BRICK_WALL)
-                .fullBlock(StocksBlocks.CRACKED_MAGMA_BRICKS, ModelTemplates.CUBE_ALL);
+                .wall(StocksBlocks.MAGMA_BRICK_WALL);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CRACKED_MAGMA_BRICKS);
         blockStateModelGenerator.family(StocksBlocks.CRYING_OBSIDIAN_BRICKS)
                 .stairs(StocksBlocks.CRYING_OBSIDIAN_BRICK_STAIRS)
                 .slab(StocksBlocks.CRYING_OBSIDIAN_BRICK_SLAB)
                 .wall(StocksBlocks.CRYING_OBSIDIAN_BRICK_WALL);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.DARK_PRISMARINE_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.MUD_BRICK_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
     }
 
     @Override

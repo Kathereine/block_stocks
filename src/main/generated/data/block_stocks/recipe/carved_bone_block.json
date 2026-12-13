@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "s": "minecraft:bone"
+  },
+  "pattern": [
+    "ss",
+    "ss"
+  ],
+  "result": {
+    "id": "block_stocks:carved_bone_block"
+  }
+}

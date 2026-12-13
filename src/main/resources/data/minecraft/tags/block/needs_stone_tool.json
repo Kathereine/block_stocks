@@ -1,0 +1,7 @@
+{
+    "replace": false,
+    "values": [
+        "block_stocks:cast_iron_block",
+        "block_stocks:cast_iron_pillar"
+    ]
+}

@@ -1,15 +1,19 @@
 package kath.blocks.client.datagen;
 
+import kath.blocks.BlockStocks;
 import kath.blocks.StocksBlocks;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
 // import net.minecraft.core.registries.Registries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.resources.Identifier;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.flag.FeatureFlags;
 // import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
@@ -34,6 +38,7 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                 generateRecipes(StocksBlocks.POLISHED_ANDESITE_STOCKS,FeatureFlags.DEFAULT_FLAGS);
                 generateRecipes(StocksBlocks.ANDESITE_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_ANDESITE.asItem(),Items.POLISHED_ANDESITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_ANDESITE.asItem(),Items.ANDESITE);
                 shapeless(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.MOSSY_ANDESITE_BRICKS.asItem())
                         .requires(StocksBlocks.ANDESITE_BRICKS.asItem())
                         .requires(Items.MOSS_BLOCK)
@@ -84,9 +89,188 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                         .define('s', Items.STONE_BRICKS)
                         .unlockedBy(getHasName(Items.STONE_BRICKS), has(Items.STONE_BRICKS))
                         .save(output);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.SUGAR_CUBE.asItem(),1)
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.SUGAR)
+                        .unlockedBy(getHasName(Items.SUGAR), has(Items.SUGAR))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS, Items.SUGAR)
+                        .requires(StocksBlocks.SUGAR_CUBE.asItem())
+                        .unlockedBy(getHasName(StocksBlocks.SUGAR_CUBE.asItem()), has(StocksBlocks.SUGAR_CUBE.asItem()))
+                        .save(output);
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,Items.STONE,StocksBlocks.STONE_PILLAR.asItem());
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,Items.STONE_BRICKS,StocksBlocks.STONE_TILES.asItem());
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,Items.STONE,StocksBlocks.STONE_TILES.asItem());
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CAST_IRON_BLOCK,Items.ANVIL);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CAST_IRON_BLOCK,Items.CHIPPED_ANVIL);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CAST_IRON_BLOCK,Items.DAMAGED_ANVIL);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CAST_IRON_PILLAR.asItem(),2)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', StocksBlocks.CAST_IRON_BLOCK.asItem())
+                        .unlockedBy(getHasName(StocksBlocks.CAST_IRON_BLOCK.asItem()), has(StocksBlocks.CAST_IRON_BLOCK.asItem()))
+                        .save(output);
+                generateRecipes(StocksBlocks.POLISHED_GRANITE_STOCKS,FeatureFlags.DEFAULT_FLAGS);
+                generateRecipes(StocksBlocks.GRANITE_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_GRANITE.asItem(),Items.POLISHED_GRANITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_GRANITE.asItem(),Items.GRANITE);
+                shapeless(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.MOSSY_GRANITE_BRICKS.asItem())
+                        .requires(StocksBlocks.GRANITE_BRICKS.asItem())
+                        .requires(Items.MOSS_BLOCK)
+                        .unlockedBy(getHasName(StocksBlocks.GRANITE_BRICKS.asItem()), has(StocksBlocks.GRANITE_BRICKS.asItem()))
+                        .save(output);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CHISELED_GRANITE.asItem())
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.POLISHED_GRANITE_SLAB)
+                        .unlockedBy(getHasName(Items.POLISHED_GRANITE_SLAB), has(Items.POLISHED_GRANITE_SLAB))
+                        .save(output);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.GRANITE_BRICK_FAMILY, Blocks.GRANITE);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.GRANITE_BRICK_FAMILY, Blocks.POLISHED_GRANITE);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.POLISHED_GRANITE_STOCKS,Blocks.GRANITE);
+                generateRecipes(StocksBlocks.POLISHED_DIORITE_STOCKS,FeatureFlags.DEFAULT_FLAGS);
+                generateRecipes(StocksBlocks.DIORITE_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_DIORITE.asItem(),Items.POLISHED_DIORITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_DIORITE.asItem(),Items.DIORITE);
+                shapeless(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.MOSSY_DIORITE_BRICKS.asItem())
+                        .requires(StocksBlocks.DIORITE_BRICKS.asItem())
+                        .requires(Items.MOSS_BLOCK)
+                        .unlockedBy(getHasName(StocksBlocks.DIORITE_BRICKS.asItem()), has(StocksBlocks.DIORITE_BRICKS.asItem()))
+                        .save(output);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CHISELED_DIORITE.asItem())
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.POLISHED_DIORITE_SLAB)
+                        .unlockedBy(getHasName(Items.POLISHED_DIORITE_SLAB), has(Items.POLISHED_DIORITE_SLAB))
+                        .save(output);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.DIORITE_BRICK_FAMILY, Blocks.DIORITE);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.DIORITE_BRICK_FAMILY, Blocks.POLISHED_DIORITE);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.POLISHED_DIORITE_STOCKS,Blocks.DIORITE);
+                generateRecipes(StocksBlocks.POLISHED_DRIPSTONE_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                generateRecipes(StocksBlocks.DRIPSTONE_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_DRIPSTONE.asItem(),StocksBlocks.POLISHED_DRIPSTONE.asItem());
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.POLISHED_DRIPSTONE.asItem(),Items.DRIPSTONE_BLOCK);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_DRIPSTONE.asItem(),Items.DRIPSTONE_BLOCK);
+                shapeless(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.MOSSY_DRIPSTONE_BRICKS.asItem())
+                        .requires(StocksBlocks.DRIPSTONE_BRICKS.asItem())
+                        .requires(Items.MOSS_BLOCK)
+                        .unlockedBy(getHasName(StocksBlocks.DRIPSTONE_BRICKS.asItem()), has(StocksBlocks.DRIPSTONE_BRICKS.asItem()))
+                        .save(output);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CHISELED_DRIPSTONE.asItem())
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', StocksBlocks.POLISHED_DRIPSTONE_SLAB.asItem())
+                        .unlockedBy(getHasName(StocksBlocks.POLISHED_DRIPSTONE_SLAB.asItem()), has(StocksBlocks.POLISHED_DRIPSTONE_SLAB.asItem()))
+                        .save(output);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.DRIPSTONE_BRICK_FAMILY, Blocks.DRIPSTONE_BLOCK);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.DRIPSTONE_BRICK_FAMILY, StocksBlocks.POLISHED_DRIPSTONE);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.POLISHED_DRIPSTONE_FAMILY,Blocks.DRIPSTONE_BLOCK);
+                smeltingResultFromBase(StocksBlocks.SMOOTH_DRIPSTONE.asItem(),Items.DRIPSTONE_BLOCK);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CARVED_BONE_BLOCK.asItem(),1)
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.BONE)
+                        .unlockedBy(getHasName(Items.BONE), has(Items.BONE))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.RED_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.red())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.ORANGE_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.orange())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.YELLOW_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.yellow())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.LIME_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.lime())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.GREEN_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.green())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CYAN_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.cyan())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.LIGHT_BLUE_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.lightBlue())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.BLUE_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.blue())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.PURPLE_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.purple())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.MAGENTA_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.magenta())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.PINK_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.pink())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.BROWN_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.brown())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.BLACK_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.black())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.GRAY_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.gray())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.LIGHT_GRAY_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.lightGray())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                shapeless(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.WHITE_CARVED_BONE_BLOCK.asItem())
+                        .requires(Items.DYE.white())
+                        .requires(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(BlockStocks.MOD_ID,"carved_bone_blocks")))
+                        .unlockedBy(getHasName(StocksBlocks.CARVED_BONE_BLOCK.asItem()), has(StocksBlocks.CARVED_BONE_BLOCK.asItem()))
+                        .save(output);
+                generateRecipes(StocksBlocks.POLISHED_BEDROCK_FAMILY, FeatureFlags.DEFAULT_FLAGS);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.POLISHED_BEDROCK_FAMILY,Blocks.BEDROCK);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.POLISHED_BEDROCK, Items.BEDROCK);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CARVED_BONE_BLOCK, Items.BONE_BLOCK);
+                shapeless(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.COVERED_DEEPSLATE_BRICKS.asItem())
+                        .requires(Items.DEEPSLATE_BRICKS)
+                        .requires(Items.MOSS_BLOCK)
+                        .unlockedBy(getHasName(Items.DEEPSLATE_BRICKS), has(Items.DEEPSLATE_BRICKS))
+                        .save(output);
+                generateRecipes(StocksBlocks.BASALT_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.BASALT_BRICK_FAMILY,Blocks.SMOOTH_BASALT);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.BASALT_BRICKS.asItem(),4)
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.SMOOTH_BASALT)
+                        .unlockedBy(getHasName(Items.SMOOTH_BASALT), has(Items.SMOOTH_BASALT))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.BASALT_BRICKS.asItem(),Items.SMOOTH_BASALT);
             }
 
             private void generateStonecutterFamilyRecipesNewBase(BlockFamily family, Block block) {

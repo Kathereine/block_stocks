@@ -8,6 +8,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.SlabType;
 
 public class CryingSlab extends SlabBlock {
     public CryingSlab(BlockBehaviour.Properties properties) {
@@ -21,10 +22,22 @@ public class CryingSlab extends SlabBlock {
                 BlockPos relativePos = pos.relative(dir);
                 BlockState blockState = level.getBlockState(relativePos);
                 if (!state.canOcclude() || !blockState.isFaceSturdy(level, relativePos, dir.getOpposite())) {
-                    double xOffset = dir.getStepX() == 0 ? random.nextDouble() : (double)0.5F + (double)dir.getStepX() * 0.6;
-                    double yOffset = dir.getStepY() == 0 ? random.nextDouble() : (double)0.5F + (double)dir.getStepY() * 0.6;
-                    double zOffset = dir.getStepZ() == 0 ? random.nextDouble() : (double)0.5F + (double)dir.getStepZ() * 0.6;
-                    level.addParticle(ParticleTypes.DRIPPING_OBSIDIAN_TEAR, (double)pos.getX() + xOffset, (double)pos.getY() + yOffset, (double)pos.getZ() + zOffset, 0.0F, 0.0F, 0.0F);
+                    if (state.getValue(TYPE) == SlabType.DOUBLE) {
+                        double xOffset = dir.getStepX() == 0 ? random.nextDouble() : (double) 0.5F + (double) dir.getStepX() * 0.6;
+                        double yOffset = dir.getStepY() == 0 ? random.nextDouble() : (double) 0.5F + (double) dir.getStepY() * 0.6;
+                        double zOffset = dir.getStepZ() == 0 ? random.nextDouble() : (double) 0.5F + (double) dir.getStepZ() * 0.6;
+                        level.addParticle(ParticleTypes.DRIPPING_OBSIDIAN_TEAR, (double) pos.getX() + xOffset, (double) pos.getY() + yOffset, (double) pos.getZ() + zOffset, 0.0F, 0.0F, 0.0F);
+                    } else if (state.getValue(TYPE) == SlabType.TOP) {
+                        double xOffset = dir.getStepX() == 0 ? random.nextDouble() : (double) 0.5F + (double) dir.getStepX() * 0.6;
+                        double yOffset = dir.getStepY() == 0 ? (random.nextDouble()/2)+0.25 : (double) 0.75F + (double) dir.getStepY() * 0.35;
+                        double zOffset = dir.getStepZ() == 0 ? random.nextDouble() : (double) 0.5F + (double) dir.getStepZ() * 0.6;
+                        level.addParticle(ParticleTypes.DRIPPING_OBSIDIAN_TEAR, (double) pos.getX() + xOffset, (double) pos.getY() + yOffset, (double) pos.getZ() + zOffset, 0.0F, 0.0F, 0.0F);
+                    } else {
+                        double xOffset = dir.getStepX() == 0 ? random.nextDouble() : (double) 0.5F + (double) dir.getStepX() * 0.6;
+                        double yOffset = dir.getStepY() == 0 ? (random.nextDouble()/2)-0.25 : (double) 0.25F + (double) dir.getStepY() * 0.35;
+                        double zOffset = dir.getStepZ() == 0 ? random.nextDouble() : (double) 0.5F + (double) dir.getStepZ() * 0.6;
+                        level.addParticle(ParticleTypes.DRIPPING_OBSIDIAN_TEAR, (double) pos.getX() + xOffset, (double) pos.getY() + yOffset, (double) pos.getZ() + zOffset, 0.0F, 0.0F, 0.0F);
+                    }
                 }
             }
         }

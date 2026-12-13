@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "block_stocks:block/covered_deepslate_bricks"
+    }
+  }
+}

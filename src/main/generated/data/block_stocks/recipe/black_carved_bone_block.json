@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:black_dye",
+    "#block_stocks:carved_bone_blocks"
+  ],
+  "result": {
+    "id": "block_stocks:black_carved_bone_block"
+  }
+}

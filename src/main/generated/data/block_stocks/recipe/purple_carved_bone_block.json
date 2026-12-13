@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:purple_dye",
+    "#block_stocks:carved_bone_blocks"
+  ],
+  "result": {
+    "id": "block_stocks:purple_carved_bone_block"
+  }
+}

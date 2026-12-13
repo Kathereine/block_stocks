@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "block_stocks:granite_bricks",
+  "result": {
+    "id": "block_stocks:granite_brick_stairs"
+  }
+}

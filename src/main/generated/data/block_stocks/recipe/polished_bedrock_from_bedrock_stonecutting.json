@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:bedrock",
+  "result": {
+    "id": "block_stocks:polished_bedrock"
+  }
+}

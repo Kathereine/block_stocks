@@ -4,6 +4,10 @@
         "block_stocks:andesite_brick_wall",
         "block_stocks:obsidian_brick_wall",
         "block_stocks:crying_obsidian_brick_wall",
-        "block_stocks:magma_brick_wall"
+        "block_stocks:magma_brick_wall",
+        "block_stocks:basalt_brick_wall",
+        "block_stocks:diorite_brick_wall",
+        "block_stocks:granite_brick_wall",
+        "block_stocks:dripstone_brick_wall"
     ]
 }

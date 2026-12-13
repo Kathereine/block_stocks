@@ -19,7 +19,7 @@ public class BlockStocks implements ModInitializer {
 	public void onInitialize() {
 		StocksBlocks.initialize();
 
-		int rand = Math.toIntExact(Math.round(Math.random() * 3));
+		int rand = Math.toIntExact(Math.round(Math.random() * 5));
 		if (rand == 0)  {
 			LOGGER.info("Blonks Stonks! (Block Stocks)");
 		} else if (rand == 1) {
@@ -29,6 +29,10 @@ public class BlockStocks implements ModInitializer {
 		} else if (rand == 3) {
 			LOGGER.info("You do not even KNOW how hard that magma pillar was to make for NO REASON!");
 			LOGGER.info("...I admit that I typed that while making it and it was because I'm just stupid (Block Stocks)");
+		} else if (rand == 4) {
+			LOGGER.info("I delayed myself playing the Silksong dlc until I finished coding in all the blocks I had textures for at the time. Which is 99 blocks. (Block Stocks)");
+		} else if (rand == 5) {
+			LOGGER.info("Fun fact! The cast iron block is just the anvil block particle texture with a border! (Block Stocks)");
 		}
 	}
 

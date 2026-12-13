@@ -14,10 +14,82 @@ public class StocksModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockStateModelGenerator) {
+        // Basics
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.COVERED_DEEPSLATE_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.BASALT_TILES);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.SUGAR_CUBE);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.SMOOTH_DRIPSTONE);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.DRIPSTONE_TILES);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_DRIPSTONE);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CRACKED_DRIPSTONE_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.MOSSY_DRIPSTONE_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CAST_IRON_BLOCK);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CRACKED_DIORITE_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CRACKED_GRANITE_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.MOSSY_DIORITE_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.MOSSY_GRANITE_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_GRANITE);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_DIORITE);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.GRANITE_TILES);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.DIORITE_TILES);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CRACKED_MAGMA_BRICKS);
         blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_BEDROCK);
         blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_OBSIDIAN);
         blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_MAGMA);
-        blockStateModelGenerator.createGlassBlocks(StocksBlocks.OBSIDIAN_GLASS, StocksBlocks.OBSIDIAN_GLASS_PANE);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_BASALT);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_RED_NETHER_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CRACKED_RED_NETHER_BRICKS);
+        // Not Basic
+
+        // Pillars
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.DARK_PRISMARINE_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.MUD_BRICK_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.CAST_IRON_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.DRIPSTONE_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.RESIN_BRICK_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.GRANITE_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.DIORITE_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.RED_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.ORANGE_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.YELLOW_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.LIME_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.GREEN_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.CYAN_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.LIGHT_BLUE_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.BLUE_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.PURPLE_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.MAGENTA_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.PINK_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.BROWN_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.BLACK_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.GRAY_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.LIGHT_GRAY_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.WHITE_CARVED_BONE_BLOCK, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        // Families
+        blockStateModelGenerator.family(StocksBlocks.BASALT_BRICKS)
+                .stairs(StocksBlocks.BASALT_BRICK_STAIRS)
+                .slab(StocksBlocks.BASALT_BRICK_SLAB)
+                .wall(StocksBlocks.BASALT_BRICK_WALL);
+        blockStateModelGenerator.family(StocksBlocks.POLISHED_DRIPSTONE)
+                .stairs(StocksBlocks.POLISHED_DRIPSTONE_STAIRS)
+                .slab(StocksBlocks.POLISHED_DRIPSTONE_SLAB);
+        blockStateModelGenerator.family(StocksBlocks.DRIPSTONE_BRICKS)
+                .stairs(StocksBlocks.DRIPSTONE_BRICK_STAIRS)
+                .slab(StocksBlocks.DRIPSTONE_BRICK_SLAB)
+                .wall(StocksBlocks.DRIPSTONE_BRICK_WALL);
+        blockStateModelGenerator.family(StocksBlocks.GRANITE_BRICKS)
+                .stairs(StocksBlocks.GRANITE_BRICK_STAIRS)
+                .slab(StocksBlocks.GRANITE_BRICK_SLAB)
+                .wall(StocksBlocks.GRANITE_BRICK_WALL);
+        blockStateModelGenerator.family(StocksBlocks.DIORITE_BRICKS)
+                .stairs(StocksBlocks.DIORITE_BRICK_STAIRS)
+                .slab(StocksBlocks.DIORITE_BRICK_SLAB)
+                .wall(StocksBlocks.DIORITE_BRICK_WALL);
+        blockStateModelGenerator.family(StocksBlocks.CRYING_OBSIDIAN_BRICKS)
+                .stairs(StocksBlocks.CRYING_OBSIDIAN_BRICK_STAIRS)
+                .slab(StocksBlocks.CRYING_OBSIDIAN_BRICK_SLAB)
+                .wall(StocksBlocks.CRYING_OBSIDIAN_BRICK_WALL);
         blockStateModelGenerator.family(StocksBlocks.ANDESITE_BRICKS)
                 .stairs(StocksBlocks.ANDESITE_BRICK_STAIRS)
                 .slab(StocksBlocks.ANDESITE_BRICK_SLAB)
@@ -36,13 +108,8 @@ public class StocksModelProvider extends FabricModelProvider {
                 .stairs(StocksBlocks.MAGMA_BRICK_STAIRS)
                 .slab(StocksBlocks.MAGMA_BRICK_SLAB)
                 .wall(StocksBlocks.MAGMA_BRICK_WALL);
-        blockStateModelGenerator.createTrivialCube(StocksBlocks.CRACKED_MAGMA_BRICKS);
-        blockStateModelGenerator.family(StocksBlocks.CRYING_OBSIDIAN_BRICKS)
-                .stairs(StocksBlocks.CRYING_OBSIDIAN_BRICK_STAIRS)
-                .slab(StocksBlocks.CRYING_OBSIDIAN_BRICK_SLAB)
-                .wall(StocksBlocks.CRYING_OBSIDIAN_BRICK_WALL);
-        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.DARK_PRISMARINE_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
-        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.MUD_BRICK_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        // Gosh stickin' whatever
+        blockStateModelGenerator.createGlassBlocks(StocksBlocks.OBSIDIAN_GLASS, StocksBlocks.OBSIDIAN_GLASS_PANE);
     }
 
     @Override

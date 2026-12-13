@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:chipped_anvil",
+  "result": {
+    "id": "block_stocks:cast_iron_block"
+  }
+}

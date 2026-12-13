@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "block_stocks:block/cast_iron_block"
+    }
+  }
+}

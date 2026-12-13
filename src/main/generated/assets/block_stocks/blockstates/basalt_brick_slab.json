@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "block_stocks:block/basalt_brick_slab"
+    },
+    "type=double": {
+      "model": "block_stocks:block/basalt_bricks"
+    },
+    "type=top": {
+      "model": "block_stocks:block/basalt_brick_slab_top"
+    }
+  }
+}

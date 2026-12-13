@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "block_stocks:sugar_cube"
+  ],
+  "result": {
+    "id": "minecraft:sugar"
+  }
+}

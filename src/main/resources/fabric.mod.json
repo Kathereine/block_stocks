@@ -25,13 +25,6 @@
 			"kath.blocks.client.datagen.BlockStocksDataGenerator"
 		]
 	},
-	"mixins": [
-		"block_stocks.mixins.json",
-		{
-			"config": "block_stocks.client.mixins.json",
-			"environment": "client"
-		}
-	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "26.3",

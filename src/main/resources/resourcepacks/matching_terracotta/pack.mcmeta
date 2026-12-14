@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "description": "Makes minecraft's terracotta match that of Block Stocks'.",
+    "pack_format": 121,
+    "min_format": 80,
+    "max_format": 180
+  }
+}

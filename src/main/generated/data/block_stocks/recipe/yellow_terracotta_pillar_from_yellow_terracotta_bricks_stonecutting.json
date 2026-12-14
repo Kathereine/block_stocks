@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "block_stocks:yellow_terracotta_bricks",
+  "result": {
+    "id": "block_stocks:yellow_terracotta_pillar"
+  }
+}

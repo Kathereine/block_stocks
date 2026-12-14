@@ -8,6 +8,9 @@
         "block_stocks:basalt_brick_wall",
         "block_stocks:diorite_brick_wall",
         "block_stocks:granite_brick_wall",
-        "block_stocks:dripstone_brick_wall"
+        "block_stocks:dripstone_brick_wall",
+        "block_stocks:terracotta_brick_wall",
+        "block_stocks:yellow_terracotta_brick_wall",
+        "block_stocks:light_gray_terracotta_brick_wall"
     ]
 }

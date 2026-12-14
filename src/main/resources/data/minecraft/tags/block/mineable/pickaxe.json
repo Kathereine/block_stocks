@@ -94,6 +94,27 @@
     "block_stocks:diorite_tiles",
     "block_stocks:diorite_pillar",
     "block_stocks:cracked_diorite_bricks",
-    "block_stocks:mossy_diorite_bricks"
+    "block_stocks:mossy_diorite_bricks",
+    "block_stocks:terracotta_bricks",
+    "block_stocks:cracked_terracotta_bricks",
+    "block_stocks:terracotta_brick_stairs",
+    "block_stocks:terracotta_brick_slab",
+    "block_stocks:terracotta_brick_wall",
+    "block_stocks:chiseled_terracotta",
+    "block_stocks:terracotta_pillar",
+    "block_stocks:yellow_terracotta_bricks",
+    "block_stocks:cracked_yellow_terracotta_bricks",
+    "block_stocks:yellow_terracotta_brick_stairs",
+    "block_stocks:yellow_terracotta_brick_slab",
+    "block_stocks:yellow_terracotta_brick_wall",
+    "block_stocks:yellow_chiseled_terracotta",
+    "block_stocks:yellow_terracotta_pillar",
+    "block_stocks:light_gray_terracotta_bricks",
+    "block_stocks:cracked_light_gray_terracotta_bricks",
+    "block_stocks:light_gray_terracotta_brick_stairs",
+    "block_stocks:light_gray_terracotta_brick_slab",
+    "block_stocks:light_gray_terracotta_brick_wall",
+    "block_stocks:light_gray_chiseled_terracotta",
+    "block_stocks:light_gray_terracotta_pillar"
   ]
 }

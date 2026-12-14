@@ -278,6 +278,33 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                         .define('s', Items.RED_NETHER_BRICK_SLAB)
                         .unlockedBy(getHasName(Items.RED_NETHER_BRICK_SLAB), has(Items.RED_NETHER_BRICK_SLAB))
                         .save(output);
+
+                generateRecipes(StocksBlocks.TERRACOTTA_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.TERRACOTTA_BRICKS.asItem(),4)
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.TERRACOTTA)
+                        .unlockedBy(getHasName(Items.TERRACOTTA), has(Items.TERRACOTTA))
+                        .save(output);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.TERRACOTTA_BRICK_FAMILY,Blocks.TERRACOTTA);
+
+                generateRecipes(StocksBlocks.YELLOW_TERRACOTTA_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.YELLOW_TERRACOTTA_BRICKS.asItem(),4)
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.DYED_TERRACOTTA.yellow())
+                        .unlockedBy(getHasName(Items.DYED_TERRACOTTA.yellow()), has(Items.DYED_TERRACOTTA.yellow()))
+                        .save(output);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.YELLOW_TERRACOTTA_BRICK_FAMILY,Blocks.DYED_TERRACOTTA.yellow());
+
+                generateRecipes(StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS.asItem(),4)
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.DYED_TERRACOTTA.lightGray())
+                        .unlockedBy(getHasName(Items.DYED_TERRACOTTA.lightGray()), has(Items.DYED_TERRACOTTA.lightGray()))
+                        .save(output);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_FAMILY,Blocks.DYED_TERRACOTTA.lightGray());
             }
 
             private void generateStonecutterFamilyRecipesNewBase(BlockFamily family, Block block) {

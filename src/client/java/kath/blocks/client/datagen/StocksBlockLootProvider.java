@@ -103,6 +103,27 @@ public class StocksBlockLootProvider extends FabricBlockLootSubProvider {
         dropSelf(StocksBlocks.MOSSY_DIORITE_BRICKS);
         dropSelf(StocksBlocks.CHISELED_DIORITE);
         dropSelf(StocksBlocks.CRACKED_DIORITE_BRICKS);
+        dropSelf(StocksBlocks.TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.TERRACOTTA_BRICK_STAIRS);
+        add(StocksBlocks.TERRACOTTA_BRICK_SLAB,createSlabItemTable(StocksBlocks.TERRACOTTA_BRICK_SLAB));
+        dropSelf(StocksBlocks.TERRACOTTA_BRICK_WALL);
+        dropSelf(StocksBlocks.TERRACOTTA_PILLAR);
+        dropSelf(StocksBlocks.CHISELED_TERRACOTTA);
+        dropSelf(StocksBlocks.CRACKED_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.YELLOW_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.YELLOW_TERRACOTTA_BRICK_STAIRS);
+        add(StocksBlocks.YELLOW_TERRACOTTA_BRICK_SLAB,createSlabItemTable(StocksBlocks.YELLOW_TERRACOTTA_BRICK_SLAB));
+        dropSelf(StocksBlocks.YELLOW_TERRACOTTA_BRICK_WALL);
+        dropSelf(StocksBlocks.YELLOW_TERRACOTTA_PILLAR);
+        dropSelf(StocksBlocks.YELLOW_CHISELED_TERRACOTTA);
+        dropSelf(StocksBlocks.CRACKED_YELLOW_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_STAIRS);
+        add(StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_SLAB,createSlabItemTable(StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_SLAB));
+        dropSelf(StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_WALL);
+        dropSelf(StocksBlocks.LIGHT_GRAY_TERRACOTTA_PILLAR);
+        dropSelf(StocksBlocks.LIGHT_GRAY_CHISELED_TERRACOTTA);
+        dropSelf(StocksBlocks.CRACKED_LIGHT_GRAY_TERRACOTTA_BRICKS);
 
     }
 }

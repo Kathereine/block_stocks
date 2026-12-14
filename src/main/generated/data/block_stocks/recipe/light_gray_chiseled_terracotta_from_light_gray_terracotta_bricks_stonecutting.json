@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "block_stocks:light_gray_terracotta_bricks",
+  "result": {
+    "id": "block_stocks:light_gray_chiseled_terracotta"
+  }
+}

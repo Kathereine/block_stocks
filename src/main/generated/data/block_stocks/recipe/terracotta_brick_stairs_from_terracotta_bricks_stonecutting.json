@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "block_stocks:terracotta_bricks",
+  "result": {
+    "id": "block_stocks:terracotta_brick_stairs"
+  }
+}

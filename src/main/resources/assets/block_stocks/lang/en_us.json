@@ -220,6 +220,10 @@
   "block.block_stocks.white_terracotta_brick_wall": "White Terracotta Brick Wall",
   "block.block_stocks.white_chiseled_terracotta": "White Chiseled Terracotta",
   "block.block_stocks.white_terracotta_pillar": "White Terracotta Pillar",
+  "block.block_stocks.cinnabar_pillar": "Cinnabar Pillar",
+  "block.block_stocks.cracked_cinnabar_bricks": "Cracked Cinnabar Bricks",
+  "block.block_stocks.sulfur_pillar": "Sulfur Pillar",
+  "block.block_stocks.cracked_sulfur_bricks": "Cracked Sulfur Bricks",
 
   "resourcePack.block_stocks.matching_terracotta.name": "Terracotta Palette Swap"
 }

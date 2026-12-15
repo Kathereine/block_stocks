@@ -124,6 +124,31 @@ public class StocksBlockLootProvider extends FabricBlockLootSubProvider {
         dropSelf(StocksBlocks.LIGHT_GRAY_TERRACOTTA_PILLAR);
         dropSelf(StocksBlocks.LIGHT_GRAY_CHISELED_TERRACOTTA);
         dropSelf(StocksBlocks.CRACKED_LIGHT_GRAY_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.SULFUR_PILLAR);
+        dropSelf(StocksBlocks.CRACKED_SULFUR_BRICKS);
+        dropSelf(StocksBlocks.CINNABAR_PILLAR);
+        dropSelf(StocksBlocks.CRACKED_CINNABAR_BRICKS);
+        dropSelf(StocksBlocks.WHITE_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.WHITE_TERRACOTTA_BRICK_STAIRS);
+        add(StocksBlocks.WHITE_TERRACOTTA_BRICK_SLAB,createSlabItemTable(StocksBlocks.WHITE_TERRACOTTA_BRICK_SLAB));
+        dropSelf(StocksBlocks.WHITE_TERRACOTTA_BRICK_WALL);
+        dropSelf(StocksBlocks.WHITE_TERRACOTTA_PILLAR);
+        dropSelf(StocksBlocks.WHITE_CHISELED_TERRACOTTA);
+        dropSelf(StocksBlocks.CRACKED_WHITE_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.GREEN_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.GREEN_TERRACOTTA_BRICK_STAIRS);
+        add(StocksBlocks.GREEN_TERRACOTTA_BRICK_SLAB,createSlabItemTable(StocksBlocks.GREEN_TERRACOTTA_BRICK_SLAB));
+        dropSelf(StocksBlocks.GREEN_TERRACOTTA_BRICK_WALL);
+        dropSelf(StocksBlocks.GREEN_TERRACOTTA_PILLAR);
+        dropSelf(StocksBlocks.GREEN_CHISELED_TERRACOTTA);
+        dropSelf(StocksBlocks.CRACKED_GREEN_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.ORANGE_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.ORANGE_TERRACOTTA_BRICK_STAIRS);
+        add(StocksBlocks.ORANGE_TERRACOTTA_BRICK_SLAB,createSlabItemTable(StocksBlocks.ORANGE_TERRACOTTA_BRICK_SLAB));
+        dropSelf(StocksBlocks.ORANGE_TERRACOTTA_BRICK_WALL);
+        dropSelf(StocksBlocks.ORANGE_TERRACOTTA_PILLAR);
+        dropSelf(StocksBlocks.ORANGE_CHISELED_TERRACOTTA);
+        dropSelf(StocksBlocks.CRACKED_ORANGE_TERRACOTTA_BRICKS);
 
     }
 }

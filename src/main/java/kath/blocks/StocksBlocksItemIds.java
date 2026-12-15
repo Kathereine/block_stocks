@@ -111,6 +111,10 @@ public class StocksBlocksItemIds {
     public static final BlockItemId MOSSY_DIORITE_BRICKS = create("mossy_diorite_bricks");
     public static final BlockItemId CHISELED_RED_NETHER_BRICKS = create("chiseled_red_nether_bricks");
     public static final BlockItemId CRACKED_RED_NETHER_BRICKS = create("cracked_red_nether_bricks");
+    public static final BlockItemId SULFUR_PILLAR = create("sulfur_pillar");
+    public static final BlockItemId CRACKED_SULFUR_BRICKS = create("cracked_sulfur_bricks");
+    public static final BlockItemId CINNABAR_PILLAR = create("cinnabar_pillar");
+    public static final BlockItemId CRACKED_CINNABAR_BRICKS = create("cracked_cinnabar_bricks");
 
     public static final BlockItemId TERRACOTTA_BRICKS = create("terracotta_bricks");
     public static final BlockItemId CRACKED_TERRACOTTA_BRICKS = create("cracked_terracotta_bricks");

@@ -11,6 +11,9 @@
         "block_stocks:dripstone_brick_wall",
         "block_stocks:terracotta_brick_wall",
         "block_stocks:yellow_terracotta_brick_wall",
-        "block_stocks:light_gray_terracotta_brick_wall"
+        "block_stocks:light_gray_terracotta_brick_wall",
+        "block_stocks:white_terracotta_brick_wall",
+        "block_stocks:green_terracotta_brick_wall",
+        "block_stocks:orange_terracotta_brick_wall"
     ]
 }

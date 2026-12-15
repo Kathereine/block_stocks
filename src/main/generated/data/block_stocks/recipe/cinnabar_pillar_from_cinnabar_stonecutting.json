@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:cinnabar",
+  "result": {
+    "id": "block_stocks:cinnabar_pillar"
+  }
+}

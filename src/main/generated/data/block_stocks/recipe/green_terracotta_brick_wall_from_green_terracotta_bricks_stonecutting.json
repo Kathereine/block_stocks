@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "block_stocks:green_terracotta_bricks",
+  "result": {
+    "id": "block_stocks:green_terracotta_brick_wall"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "block_stocks:block/white_terracotta_brick_slab"
+    },
+    "type=double": {
+      "model": "block_stocks:block/white_terracotta_bricks"
+    },
+    "type=top": {
+      "model": "block_stocks:block/white_terracotta_brick_slab_top"
+    }
+  }
+}

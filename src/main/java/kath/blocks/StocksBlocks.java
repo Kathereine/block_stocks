@@ -137,6 +137,10 @@ public class StocksBlocks {
     public static final Block DIORITE_BRICK_WALL = register(StocksBlocksItemIds.DIORITE_BRICK_WALL, WallBlock::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.DIORITE_BRICKS));
     public static final Block CHISELED_RED_NETHER_BRICKS = register(StocksBlocksItemIds.CHISELED_RED_NETHER_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.RED_NETHER_BRICKS));
     public static final Block CRACKED_RED_NETHER_BRICKS = register(StocksBlocksItemIds.CRACKED_RED_NETHER_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.RED_NETHER_BRICKS));
+    public static final Block CRACKED_SULFUR_BRICKS = register(StocksBlocksItemIds.CRACKED_SULFUR_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.SULFUR_BRICKS));
+    public static final Block CRACKED_CINNABAR_BRICKS = register(StocksBlocksItemIds.CRACKED_CINNABAR_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.CINNABAR_BRICKS));
+    public static final Block SULFUR_PILLAR = register(StocksBlocksItemIds.SULFUR_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.SULFUR_BRICKS));
+    public static final Block CINNABAR_PILLAR = register(StocksBlocksItemIds.CINNABAR_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.CINNABAR_BRICKS));
 
     public static final Block TERRACOTTA_BRICKS = register(StocksBlocksItemIds.TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.TERRACOTTA));
     public static final Block CRACKED_TERRACOTTA_BRICKS = register(StocksBlocksItemIds.CRACKED_TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(TERRACOTTA_BRICKS));
@@ -161,6 +165,30 @@ public class StocksBlocks {
     public static final Block LIGHT_GRAY_TERRACOTTA_BRICK_WALL = register(StocksBlocksItemIds.LIGHT_GRAY_TERRACOTTA_BRICK_WALL, WallBlock::new, BlockBehaviour.Properties.ofFullCopy(LIGHT_GRAY_TERRACOTTA_BRICKS));
     public static final Block LIGHT_GRAY_CHISELED_TERRACOTTA = register(StocksBlocksItemIds.LIGHT_GRAY_CHISELED_TERRACOTTA, Block::new, BlockBehaviour.Properties.ofFullCopy(LIGHT_GRAY_TERRACOTTA_BRICKS));
     public static final Block LIGHT_GRAY_TERRACOTTA_PILLAR = register(StocksBlocksItemIds.LIGHT_GRAY_TERRACOTTA_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(LIGHT_GRAY_TERRACOTTA_BRICKS));
+
+    public static final Block WHITE_TERRACOTTA_BRICKS = register(StocksBlocksItemIds.WHITE_TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DYED_TERRACOTTA.white()));
+    public static final Block CRACKED_WHITE_TERRACOTTA_BRICKS = register(StocksBlocksItemIds.CRACKED_WHITE_TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(WHITE_TERRACOTTA_BRICKS));
+    public static final Block WHITE_TERRACOTTA_BRICK_STAIRS = register(StocksBlocksItemIds.WHITE_TERRACOTTA_BRICK_STAIRS, settings -> new StairBlock(WHITE_TERRACOTTA_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.WHITE_TERRACOTTA_BRICKS));
+    public static final Block WHITE_TERRACOTTA_BRICK_SLAB = register(StocksBlocksItemIds.WHITE_TERRACOTTA_BRICK_SLAB, SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(WHITE_TERRACOTTA_BRICKS));
+    public static final Block WHITE_TERRACOTTA_BRICK_WALL = register(StocksBlocksItemIds.WHITE_TERRACOTTA_BRICK_WALL, WallBlock::new, BlockBehaviour.Properties.ofFullCopy(WHITE_TERRACOTTA_BRICKS));
+    public static final Block WHITE_CHISELED_TERRACOTTA = register(StocksBlocksItemIds.WHITE_CHISELED_TERRACOTTA, Block::new, BlockBehaviour.Properties.ofFullCopy(WHITE_TERRACOTTA_BRICKS));
+    public static final Block WHITE_TERRACOTTA_PILLAR = register(StocksBlocksItemIds.WHITE_TERRACOTTA_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(WHITE_TERRACOTTA_BRICKS));
+
+    public static final Block GREEN_TERRACOTTA_BRICKS = register(StocksBlocksItemIds.GREEN_TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DYED_TERRACOTTA.green()));
+    public static final Block CRACKED_GREEN_TERRACOTTA_BRICKS = register(StocksBlocksItemIds.CRACKED_GREEN_TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(GREEN_TERRACOTTA_BRICKS));
+    public static final Block GREEN_TERRACOTTA_BRICK_STAIRS = register(StocksBlocksItemIds.GREEN_TERRACOTTA_BRICK_STAIRS, settings -> new StairBlock(GREEN_TERRACOTTA_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.GREEN_TERRACOTTA_BRICKS));
+    public static final Block GREEN_TERRACOTTA_BRICK_SLAB = register(StocksBlocksItemIds.GREEN_TERRACOTTA_BRICK_SLAB, SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(GREEN_TERRACOTTA_BRICKS));
+    public static final Block GREEN_TERRACOTTA_BRICK_WALL = register(StocksBlocksItemIds.GREEN_TERRACOTTA_BRICK_WALL, WallBlock::new, BlockBehaviour.Properties.ofFullCopy(GREEN_TERRACOTTA_BRICKS));
+    public static final Block GREEN_CHISELED_TERRACOTTA = register(StocksBlocksItemIds.GREEN_CHISELED_TERRACOTTA, Block::new, BlockBehaviour.Properties.ofFullCopy(GREEN_TERRACOTTA_BRICKS));
+    public static final Block GREEN_TERRACOTTA_PILLAR = register(StocksBlocksItemIds.GREEN_TERRACOTTA_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(GREEN_TERRACOTTA_BRICKS));
+
+    public static final Block ORANGE_TERRACOTTA_BRICKS = register(StocksBlocksItemIds.ORANGE_TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DYED_TERRACOTTA.orange()));
+    public static final Block CRACKED_ORANGE_TERRACOTTA_BRICKS = register(StocksBlocksItemIds.CRACKED_ORANGE_TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(ORANGE_TERRACOTTA_BRICKS));
+    public static final Block ORANGE_TERRACOTTA_BRICK_STAIRS = register(StocksBlocksItemIds.ORANGE_TERRACOTTA_BRICK_STAIRS, settings -> new StairBlock(ORANGE_TERRACOTTA_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.ORANGE_TERRACOTTA_BRICKS));
+    public static final Block ORANGE_TERRACOTTA_BRICK_SLAB = register(StocksBlocksItemIds.ORANGE_TERRACOTTA_BRICK_SLAB, SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(ORANGE_TERRACOTTA_BRICKS));
+    public static final Block ORANGE_TERRACOTTA_BRICK_WALL = register(StocksBlocksItemIds.ORANGE_TERRACOTTA_BRICK_WALL, WallBlock::new, BlockBehaviour.Properties.ofFullCopy(ORANGE_TERRACOTTA_BRICKS));
+    public static final Block ORANGE_CHISELED_TERRACOTTA = register(StocksBlocksItemIds.ORANGE_CHISELED_TERRACOTTA, Block::new, BlockBehaviour.Properties.ofFullCopy(ORANGE_TERRACOTTA_BRICKS));
+    public static final Block ORANGE_TERRACOTTA_PILLAR = register(StocksBlocksItemIds.ORANGE_TERRACOTTA_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(ORANGE_TERRACOTTA_BRICKS));
 
     // Block Families
     public static final BlockFamily POLISHED_ANDESITE_STOCKS =
@@ -253,6 +281,18 @@ public class StocksBlocks {
                     .chiseled(CHISELED_BASALT)
                     .generateStonecutterRecipe()
                     .getFamily();
+    public static final BlockFamily SULFUR_BRICK_STOCKS =
+            new BlockFamily.Builder(Blocks.SULFUR_BRICKS)
+                    .cracked(CRACKED_SULFUR_BRICKS)
+                    .pillar(SULFUR_PILLAR)
+                    .generateStonecutterRecipe()
+                    .getFamily();
+    public static final BlockFamily CINNABAR_BRICK_STOCKS =
+            new BlockFamily.Builder(Blocks.CINNABAR_BRICKS)
+                    .cracked(CRACKED_CINNABAR_BRICKS)
+                    .pillar(CINNABAR_PILLAR)
+                    .generateStonecutterRecipe()
+                    .getFamily();
 
     public static final BlockFamily TERRACOTTA_BRICK_FAMILY =
             new BlockFamily.Builder(TERRACOTTA_BRICKS)
@@ -282,6 +322,36 @@ public class StocksBlocks {
                     .cracked(CRACKED_LIGHT_GRAY_TERRACOTTA_BRICKS)
                     .chiseled(LIGHT_GRAY_CHISELED_TERRACOTTA)
                     .pillar(LIGHT_GRAY_TERRACOTTA_PILLAR)
+                    .generateStonecutterRecipe()
+                    .getFamily();
+    public static final BlockFamily WHITE_TERRACOTTA_BRICK_FAMILY =
+            new BlockFamily.Builder(WHITE_TERRACOTTA_BRICKS)
+                    .stairs(WHITE_TERRACOTTA_BRICK_STAIRS)
+                    .slab(WHITE_TERRACOTTA_BRICK_SLAB)
+                    .wall(WHITE_TERRACOTTA_BRICK_WALL)
+                    .cracked(CRACKED_WHITE_TERRACOTTA_BRICKS)
+                    .chiseled(WHITE_CHISELED_TERRACOTTA)
+                    .pillar(WHITE_TERRACOTTA_PILLAR)
+                    .generateStonecutterRecipe()
+                    .getFamily();
+    public static final BlockFamily GREEN_TERRACOTTA_BRICK_FAMILY =
+            new BlockFamily.Builder(GREEN_TERRACOTTA_BRICKS)
+                    .stairs(GREEN_TERRACOTTA_BRICK_STAIRS)
+                    .slab(GREEN_TERRACOTTA_BRICK_SLAB)
+                    .wall(GREEN_TERRACOTTA_BRICK_WALL)
+                    .cracked(CRACKED_GREEN_TERRACOTTA_BRICKS)
+                    .chiseled(GREEN_CHISELED_TERRACOTTA)
+                    .pillar(GREEN_TERRACOTTA_PILLAR)
+                    .generateStonecutterRecipe()
+                    .getFamily();
+    public static final BlockFamily ORANGE_TERRACOTTA_BRICK_FAMILY =
+            new BlockFamily.Builder(ORANGE_TERRACOTTA_BRICKS)
+                    .stairs(ORANGE_TERRACOTTA_BRICK_STAIRS)
+                    .slab(ORANGE_TERRACOTTA_BRICK_SLAB)
+                    .wall(ORANGE_TERRACOTTA_BRICK_WALL)
+                    .cracked(CRACKED_ORANGE_TERRACOTTA_BRICKS)
+                    .chiseled(ORANGE_CHISELED_TERRACOTTA)
+                    .pillar(ORANGE_TERRACOTTA_PILLAR)
                     .generateStonecutterRecipe()
                     .getFamily();
 
@@ -377,6 +447,10 @@ public class StocksBlocks {
             creativeTab.insertAfter(BASALT_TILES.asItem(),CHISELED_BASALT.asItem());
             creativeTab.insertAfter(Items.RED_NETHER_BRICKS, CHISELED_RED_NETHER_BRICKS.asItem());
             creativeTab.insertAfter(Items.RED_NETHER_BRICK_WALL, CRACKED_RED_NETHER_BRICKS.asItem());
+            creativeTab.insertAfter(Items.SULFUR_BRICK_WALL, CRACKED_SULFUR_BRICKS.asItem());
+            creativeTab.insertAfter(Items.CHISELED_SULFUR, SULFUR_PILLAR.asItem());
+            creativeTab.insertAfter(Items.CINNABAR_BRICK_WALL, CRACKED_CINNABAR_BRICKS.asItem());
+            creativeTab.insertAfter(Items.CHISELED_CINNABAR, CINNABAR_PILLAR.asItem());
         });
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COLORED_BLOCKS).register((creativeTab) -> {
@@ -420,6 +494,28 @@ public class StocksBlocks {
             creativeTab.insertAfter(LIGHT_GRAY_TERRACOTTA_BRICK_WALL.asItem(),CRACKED_LIGHT_GRAY_TERRACOTTA_BRICKS.asItem());
             creativeTab.insertAfter(CRACKED_LIGHT_GRAY_TERRACOTTA_BRICKS.asItem(),LIGHT_GRAY_CHISELED_TERRACOTTA.asItem());
             creativeTab.insertAfter(LIGHT_GRAY_CHISELED_TERRACOTTA.asItem(),LIGHT_GRAY_TERRACOTTA_PILLAR.asItem());
+            creativeTab.insertAfter(Items.DYED_TERRACOTTA.white(),WHITE_TERRACOTTA_BRICKS.asItem());
+            creativeTab.insertAfter(WHITE_TERRACOTTA_BRICKS.asItem(),WHITE_TERRACOTTA_BRICK_STAIRS.asItem());
+            creativeTab.insertAfter(WHITE_TERRACOTTA_BRICK_STAIRS.asItem(),WHITE_TERRACOTTA_BRICK_SLAB.asItem());
+            creativeTab.insertAfter(WHITE_TERRACOTTA_BRICK_SLAB.asItem(),WHITE_TERRACOTTA_BRICK_WALL.asItem());
+            creativeTab.insertAfter(WHITE_TERRACOTTA_BRICK_WALL.asItem(),CRACKED_WHITE_TERRACOTTA_BRICKS.asItem());
+            creativeTab.insertAfter(CRACKED_WHITE_TERRACOTTA_BRICKS.asItem(),WHITE_CHISELED_TERRACOTTA.asItem());
+            creativeTab.insertAfter(WHITE_CHISELED_TERRACOTTA.asItem(),WHITE_TERRACOTTA_PILLAR.asItem());
+            creativeTab.insertAfter(Items.DYED_TERRACOTTA.green(),GREEN_TERRACOTTA_BRICKS.asItem());
+            creativeTab.insertAfter(GREEN_TERRACOTTA_BRICKS.asItem(),GREEN_TERRACOTTA_BRICK_STAIRS.asItem());
+            creativeTab.insertAfter(GREEN_TERRACOTTA_BRICK_STAIRS.asItem(),GREEN_TERRACOTTA_BRICK_SLAB.asItem());
+            creativeTab.insertAfter(GREEN_TERRACOTTA_BRICK_SLAB.asItem(),GREEN_TERRACOTTA_BRICK_WALL.asItem());
+            creativeTab.insertAfter(GREEN_TERRACOTTA_BRICK_WALL.asItem(),CRACKED_GREEN_TERRACOTTA_BRICKS.asItem());
+            creativeTab.insertAfter(CRACKED_GREEN_TERRACOTTA_BRICKS.asItem(),GREEN_CHISELED_TERRACOTTA.asItem());
+            creativeTab.insertAfter(GREEN_CHISELED_TERRACOTTA.asItem(),GREEN_TERRACOTTA_PILLAR.asItem());
+            creativeTab.insertAfter(Items.DYED_TERRACOTTA.orange(),ORANGE_TERRACOTTA_BRICKS.asItem());
+            creativeTab.insertAfter(ORANGE_TERRACOTTA_BRICKS.asItem(),ORANGE_TERRACOTTA_BRICK_STAIRS.asItem());
+            creativeTab.insertAfter(ORANGE_TERRACOTTA_BRICK_STAIRS.asItem(),ORANGE_TERRACOTTA_BRICK_SLAB.asItem());
+            creativeTab.insertAfter(ORANGE_TERRACOTTA_BRICK_SLAB.asItem(),ORANGE_TERRACOTTA_BRICK_WALL.asItem());
+            creativeTab.insertAfter(ORANGE_TERRACOTTA_BRICK_WALL.asItem(),CRACKED_ORANGE_TERRACOTTA_BRICKS.asItem());
+            creativeTab.insertAfter(CRACKED_ORANGE_TERRACOTTA_BRICKS.asItem(),ORANGE_CHISELED_TERRACOTTA.asItem());
+            creativeTab.insertAfter(ORANGE_CHISELED_TERRACOTTA.asItem(),ORANGE_TERRACOTTA_PILLAR.asItem());
+
         });
     }
 }

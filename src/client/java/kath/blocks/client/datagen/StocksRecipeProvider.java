@@ -278,7 +278,12 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                         .define('s', Items.RED_NETHER_BRICK_SLAB)
                         .unlockedBy(getHasName(Items.RED_NETHER_BRICK_SLAB), has(Items.RED_NETHER_BRICK_SLAB))
                         .save(output);
-
+                generateRecipes(StocksBlocks.SULFUR_BRICK_STOCKS,FeatureFlags.DEFAULT_FLAGS);
+                generateRecipes(StocksBlocks.CINNABAR_BRICK_STOCKS,FeatureFlags.DEFAULT_FLAGS);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.SULFUR_BRICK_STOCKS,Blocks.POLISHED_SULFUR);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.CINNABAR_BRICK_STOCKS,Blocks.POLISHED_CINNABAR);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.SULFUR_PILLAR.asItem(),Items.SULFUR);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CINNABAR_PILLAR.asItem(),Items.CINNABAR);
                 generateRecipes(StocksBlocks.TERRACOTTA_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
                 shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.TERRACOTTA_BRICKS.asItem(),4)
                         .pattern("ss")
@@ -287,7 +292,6 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.TERRACOTTA), has(Items.TERRACOTTA))
                         .save(output);
                 generateStonecutterFamilyRecipesNewBase(StocksBlocks.TERRACOTTA_BRICK_FAMILY,Blocks.TERRACOTTA);
-
                 generateRecipes(StocksBlocks.YELLOW_TERRACOTTA_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
                 shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.YELLOW_TERRACOTTA_BRICKS.asItem(),4)
                         .pattern("ss")
@@ -296,7 +300,6 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.DYED_TERRACOTTA.yellow()), has(Items.DYED_TERRACOTTA.yellow()))
                         .save(output);
                 generateStonecutterFamilyRecipesNewBase(StocksBlocks.YELLOW_TERRACOTTA_BRICK_FAMILY,Blocks.DYED_TERRACOTTA.yellow());
-
                 generateRecipes(StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
                 shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICKS.asItem(),4)
                         .pattern("ss")
@@ -305,6 +308,34 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.DYED_TERRACOTTA.lightGray()), has(Items.DYED_TERRACOTTA.lightGray()))
                         .save(output);
                 generateStonecutterFamilyRecipesNewBase(StocksBlocks.LIGHT_GRAY_TERRACOTTA_BRICK_FAMILY,Blocks.DYED_TERRACOTTA.lightGray());
+
+                generateRecipes(StocksBlocks.WHITE_TERRACOTTA_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.WHITE_TERRACOTTA_BRICKS.asItem(),4)
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.DYED_TERRACOTTA.white())
+                        .unlockedBy(getHasName(Items.DYED_TERRACOTTA.white()), has(Items.DYED_TERRACOTTA.white()))
+                        .save(output);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.WHITE_TERRACOTTA_BRICK_FAMILY,Blocks.DYED_TERRACOTTA.white());
+
+                generateRecipes(StocksBlocks.GREEN_TERRACOTTA_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.GREEN_TERRACOTTA_BRICKS.asItem(),4)
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.DYED_TERRACOTTA.green())
+                        .unlockedBy(getHasName(Items.DYED_TERRACOTTA.green()), has(Items.DYED_TERRACOTTA.green()))
+                        .save(output);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.GREEN_TERRACOTTA_BRICK_FAMILY,Blocks.DYED_TERRACOTTA.green());
+
+                generateRecipes(StocksBlocks.ORANGE_TERRACOTTA_BRICK_FAMILY,FeatureFlags.DEFAULT_FLAGS);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.ORANGE_TERRACOTTA_BRICKS.asItem(),4)
+                        .pattern("ss")
+                        .pattern("ss")
+                        .define('s', Items.DYED_TERRACOTTA.orange())
+                        .unlockedBy(getHasName(Items.DYED_TERRACOTTA.orange()), has(Items.DYED_TERRACOTTA.orange()))
+                        .save(output);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.ORANGE_TERRACOTTA_BRICK_FAMILY,Blocks.DYED_TERRACOTTA.orange());
+
             }
 
             private void generateStonecutterFamilyRecipesNewBase(BlockFamily family, Block block) {

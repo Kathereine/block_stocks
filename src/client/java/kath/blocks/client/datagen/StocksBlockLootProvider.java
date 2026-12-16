@@ -149,6 +149,12 @@ public class StocksBlockLootProvider extends FabricBlockLootSubProvider {
         dropSelf(StocksBlocks.ORANGE_TERRACOTTA_PILLAR);
         dropSelf(StocksBlocks.ORANGE_CHISELED_TERRACOTTA);
         dropSelf(StocksBlocks.CRACKED_ORANGE_TERRACOTTA_BRICKS);
+        dropSelf(StocksBlocks.CRACKED_END_STONE_BRICKS);
+        dropSelf(StocksBlocks.CHISELED_DARK_PRISMARINE);
+        dropSelf(StocksBlocks.CHISELED_END_STONE);
+        dropSelf(StocksBlocks.CHISELED_PRISMARINE_BRICKS);
+        dropSelf(StocksBlocks.CHISELED_PURPUR);
+        dropSelf(StocksBlocks.END_STONE_PILLAR);
 
     }
 }

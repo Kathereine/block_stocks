@@ -98,7 +98,7 @@ public class StocksBlocks {
     public static final Block DRIPSTONE_BRICK_SLAB = register(StocksBlocksItemIds.DRIPSTONE_BRICK_SLAB, SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.DRIPSTONE_BRICKS));
     public static final Block DRIPSTONE_BRICK_STAIRS = register(StocksBlocksItemIds.DRIPSTONE_BRICK_STAIRS, settings -> new StairBlock(DRIPSTONE_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(StocksBlocks.DRIPSTONE_BRICKS));
     public static final Block DRIPSTONE_BRICK_WALL = register(StocksBlocksItemIds.DRIPSTONE_BRICK_WALL, WallBlock::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.DRIPSTONE_BRICKS));
-    public static final Block CAST_IRON_BLOCK = register(StocksBlocksItemIds.CAST_IRON_BLOCK, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ANVIL).requiresCorrectToolForDrops().sound(new SoundType(1.0F, 1.0F, SoundEvents.IRON_BREAK, SoundEvents.IRON_STEP, SoundEvents.ANVIL_PLACE, SoundEvents.IRON_HIT, SoundEvents.IRON_FALL)));
+    public static final Block CAST_IRON_BLOCK = register(StocksBlocksItemIds.CAST_IRON_BLOCK, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ANVIL).requiresCorrectToolForDrops().sound(new SoundType(1.0F, 1.0F, SoundEvents.IRON_BREAK, SoundEvents.IRON_STEP, SoundEvents.ANVIL_PLACE, SoundEvents.IRON_HIT, SoundEvents.IRON_FALL)).mapColor(MapColor.COLOR_GRAY));
     public static final Block CAST_IRON_PILLAR = register(StocksBlocksItemIds.CAST_IRON_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(StocksBlocks.CAST_IRON_BLOCK));
     public static final Block CARVED_BONE_BLOCK = register(StocksBlocksItemIds.CARVED_BONE_BLOCK, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.BONE_BLOCK));
     public static final Block RED_CARVED_BONE_BLOCK = register(StocksBlocksItemIds.RED_CARVED_BONE_BLOCK, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.BONE_BLOCK).mapColor(MapColor.TERRACOTTA_RED));
@@ -141,6 +141,12 @@ public class StocksBlocks {
     public static final Block CRACKED_CINNABAR_BRICKS = register(StocksBlocksItemIds.CRACKED_CINNABAR_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.CINNABAR_BRICKS));
     public static final Block SULFUR_PILLAR = register(StocksBlocksItemIds.SULFUR_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.SULFUR_BRICKS));
     public static final Block CINNABAR_PILLAR = register(StocksBlocksItemIds.CINNABAR_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.CINNABAR_BRICKS));
+    public static final Block CRACKED_END_STONE_BRICKS = register(StocksBlocksItemIds.CRACKED_END_STONE_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.END_STONE_BRICKS));
+    public static final Block CHISELED_END_STONE = register(StocksBlocksItemIds.CHISELED_END_STONE, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.END_STONE_BRICKS));
+    public static final Block END_STONE_PILLAR = register(StocksBlocksItemIds.END_STONE_PILLAR, RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.END_STONE_BRICKS));
+    public static final Block CHISELED_DARK_PRISMARINE = register(StocksBlocksItemIds.CHISELED_DARK_PRISMARINE, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DARK_PRISMARINE));
+    public static final Block CHISELED_PRISMARINE_BRICKS = register(StocksBlocksItemIds.CHISELED_PRISMARINE_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.PRISMARINE_BRICKS));
+    public static final Block CHISELED_PURPUR = register(StocksBlocksItemIds.CHISELED_PURPUR, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.PURPUR_BLOCK));
 
     public static final Block TERRACOTTA_BRICKS = register(StocksBlocksItemIds.TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.TERRACOTTA));
     public static final Block CRACKED_TERRACOTTA_BRICKS = register(StocksBlocksItemIds.CRACKED_TERRACOTTA_BRICKS, Block::new, BlockBehaviour.Properties.ofFullCopy(TERRACOTTA_BRICKS));
@@ -291,6 +297,13 @@ public class StocksBlocks {
             new BlockFamily.Builder(Blocks.CINNABAR_BRICKS)
                     .cracked(CRACKED_CINNABAR_BRICKS)
                     .pillar(CINNABAR_PILLAR)
+                    .generateStonecutterRecipe()
+                    .getFamily();
+    public static final BlockFamily ENDSTONE_STOCKS =
+            new BlockFamily.Builder(Blocks.END_STONE_BRICKS)
+                    .cracked(CRACKED_END_STONE_BRICKS)
+                    .chiseled(CHISELED_END_STONE)
+                    .pillar(END_STONE_PILLAR)
                     .generateStonecutterRecipe()
                     .getFamily();
 
@@ -451,6 +464,12 @@ public class StocksBlocks {
             creativeTab.insertAfter(Items.CHISELED_SULFUR, SULFUR_PILLAR.asItem());
             creativeTab.insertAfter(Items.CINNABAR_BRICK_WALL, CRACKED_CINNABAR_BRICKS.asItem());
             creativeTab.insertAfter(Items.CHISELED_CINNABAR, CINNABAR_PILLAR.asItem());
+            creativeTab.insertAfter(Items.END_STONE_BRICK_WALL, END_STONE_PILLAR.asItem());
+            creativeTab.insertAfter(Items.END_STONE_BRICK_WALL, CHISELED_END_STONE.asItem());
+            creativeTab.insertAfter(Items.END_STONE_BRICK_WALL, CRACKED_END_STONE_BRICKS.asItem());
+            creativeTab.insertAfter(Items.PRISMARINE_BRICK_SLAB, CHISELED_PRISMARINE_BRICKS.asItem());
+            creativeTab.insertAfter(Items.DARK_PRISMARINE_SLAB, CHISELED_DARK_PRISMARINE.asItem());
+            creativeTab.insertBefore(Items.PURPUR_PILLAR, CHISELED_PURPUR.asItem());
         });
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COLORED_BLOCKS).register((creativeTab) -> {

@@ -38,8 +38,8 @@
     "block_stocks:basalt_tiles",
     "block_stocks:basalt_bricks",
     "block_stocks:chiseled_basalt",
-    "block_stocks:chiseled_red_nether_brick",
-    "block_stocks:cracked_red_nether_brick",
+    "block_stocks:chiseled_red_nether_bricks",
+    "block_stocks:cracked_red_nether_bricks",
     "block_stocks:basalt_brick_stairs",
     "block_stocks:basalt_brick_slab",
     "block_stocks:basalt_brick_wall",
@@ -140,6 +140,12 @@
     "block_stocks:orange_terracotta_brick_slab",
     "block_stocks:orange_terracotta_brick_wall",
     "block_stocks:orange_chiseled_terracotta",
-    "block_stocks:orange_terracotta_pillar"
+    "block_stocks:orange_terracotta_pillar",
+    "block_stocks:chiseled_end_stone",
+    "block_stocks:chiseled_dark_prismarine",
+    "block_stocks:chiseled_prismarine_bricks",
+    "block_stocks:chiseled_purpur",
+    "block_stocks:end_stone_pillar",
+    "block_stocks:cracked_end_stone_bricks"
   ]
 }

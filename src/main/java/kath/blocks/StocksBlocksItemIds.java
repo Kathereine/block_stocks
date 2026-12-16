@@ -115,6 +115,12 @@ public class StocksBlocksItemIds {
     public static final BlockItemId CRACKED_SULFUR_BRICKS = create("cracked_sulfur_bricks");
     public static final BlockItemId CINNABAR_PILLAR = create("cinnabar_pillar");
     public static final BlockItemId CRACKED_CINNABAR_BRICKS = create("cracked_cinnabar_bricks");
+    public static final BlockItemId CHISELED_PRISMARINE_BRICKS = create("chiseled_prismarine_bricks");
+    public static final BlockItemId CHISELED_DARK_PRISMARINE = create("chiseled_dark_prismarine");
+    public static final BlockItemId CHISELED_END_STONE = create("chiseled_end_stone");
+    public static final BlockItemId CRACKED_END_STONE_BRICKS = create("cracked_end_stone_bricks");
+    public static final BlockItemId END_STONE_PILLAR = create("end_stone_pillar");
+    public static final BlockItemId CHISELED_PURPUR = create("chiseled_purpur");
 
     public static final BlockItemId TERRACOTTA_BRICKS = create("terracotta_bricks");
     public static final BlockItemId CRACKED_TERRACOTTA_BRICKS = create("cracked_terracotta_bricks");

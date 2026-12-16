@@ -53,6 +53,11 @@ public class StocksModelProvider extends FabricModelProvider {
         blockStateModelGenerator.createTrivialCube(StocksBlocks.GREEN_CHISELED_TERRACOTTA);
         blockStateModelGenerator.createTrivialCube(StocksBlocks.CRACKED_ORANGE_TERRACOTTA_BRICKS);
         blockStateModelGenerator.createTrivialCube(StocksBlocks.ORANGE_CHISELED_TERRACOTTA);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CRACKED_END_STONE_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_PURPUR);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_DARK_PRISMARINE);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_PRISMARINE_BRICKS);
+        blockStateModelGenerator.createTrivialCube(StocksBlocks.CHISELED_END_STONE);
         // Not Basic
 
         // Pillars
@@ -88,6 +93,7 @@ public class StocksModelProvider extends FabricModelProvider {
         blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.WHITE_TERRACOTTA_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
         blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.GREEN_TERRACOTTA_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
         blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.ORANGE_TERRACOTTA_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
+        blockStateModelGenerator.createRotatedPillarWithHorizontalVariant(StocksBlocks.END_STONE_PILLAR, TexturedModel.COLUMN_ALT,TexturedModel.COLUMN_HORIZONTAL_ALT);
 
         // Families
         blockStateModelGenerator.family(StocksBlocks.BASALT_BRICKS)

@@ -224,6 +224,14 @@
   "block.block_stocks.cracked_cinnabar_bricks": "Cracked Cinnabar Bricks",
   "block.block_stocks.sulfur_pillar": "Sulfur Pillar",
   "block.block_stocks.cracked_sulfur_bricks": "Cracked Sulfur Bricks",
+  "block.block_stocks.chiseled_prismarine_bricks": "Chiseled Prismarine Bricks",
+  "block.block_stocks.chiseled_dark_prismarine": "Chiseled Dark Prismarine",
+  "block.block_stocks.chiseled_purpur": "Chiseled Purpur",
+  "block.block_stocks.chiseled_end_stone": "Chiseled End Stone",
+  "block.block_stocks.end_stone_pillar": "End Stone Pillar",
+  "block.block_stocks.cracked_end_stone_bricks": "Cracked End Stone Bricks",
 
-  "resourcePack.block_stocks.matching_terracotta.name": "Terracotta Palette Swap"
+  "resourcePack.block_stocks.matching_terracotta.name": "Terracotta Palette Swap",
+
+  "tag.item.block_stocks.carved_bone_blocks": "Carved Bone Blocks"
 }

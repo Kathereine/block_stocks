@@ -336,6 +336,43 @@ public class StocksRecipeProvider extends FabricRecipeProvider {
                         .save(output);
                 generateStonecutterFamilyRecipesNewBase(StocksBlocks.ORANGE_TERRACOTTA_BRICK_FAMILY,Blocks.DYED_TERRACOTTA.orange());
 
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CHISELED_DARK_PRISMARINE.asItem(),1)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.DARK_PRISMARINE_SLAB)
+                        .unlockedBy(getHasName(Items.DARK_PRISMARINE_SLAB), has(Items.DARK_PRISMARINE_SLAB))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_DARK_PRISMARINE.asItem(),Items.DARK_PRISMARINE);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CHISELED_PURPUR.asItem(),1)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.PURPUR_SLAB)
+                        .unlockedBy(getHasName(Items.PURPUR_SLAB), has(Items.PURPUR_SLAB))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_PURPUR.asItem(),Items.PURPUR_BLOCK);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CHISELED_PRISMARINE_BRICKS.asItem(),1)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.PRISMARINE_BRICK_SLAB)
+                        .unlockedBy(getHasName(Items.PRISMARINE_BRICK_SLAB), has(Items.PRISMARINE_BRICK_SLAB))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_PRISMARINE_BRICKS.asItem(),Items.PRISMARINE_BRICKS);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.CHISELED_END_STONE.asItem(),1)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.END_STONE_BRICK_SLAB)
+                        .unlockedBy(getHasName(Items.END_STONE_BRICK_SLAB), has(Items.END_STONE_BRICK_SLAB))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.CHISELED_END_STONE.asItem(),Items.END_STONE_BRICKS);
+                shaped(RecipeCategory.BUILDING_BLOCKS, StocksBlocks.END_STONE_PILLAR.asItem(),2)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', Items.END_STONE_BRICKS)
+                        .unlockedBy(getHasName(Items.END_STONE_BRICKS), has(Items.END_STONE_BRICKS))
+                        .save(output);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS,StocksBlocks.END_STONE_PILLAR.asItem(),Items.END_STONE_BRICKS);
+                generateStonecutterFamilyRecipesNewBase(StocksBlocks.ENDSTONE_STOCKS,Blocks.END_STONE);
+                smeltingResultFromBase(StocksBlocks.CRACKED_END_STONE_BRICKS.asItem(),Items.END_STONE_BRICKS);
             }
 
             private void generateStonecutterFamilyRecipesNewBase(BlockFamily family, Block block) {
